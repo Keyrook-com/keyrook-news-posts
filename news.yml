@@ -1,0 +1,127 @@
+name: News
+
+# Posts for keyrook.com/news, in the open: on every push to a pull request
+# here, the light check runs (scripts/light-check.mjs) — scope, YAML, dates,
+# raw HTML, links, file kinds and sizes, and whether every CVE named has a
+# published record. It runs this repository's master code and reads the pull
+# request only through git: nothing from a pull request is installed or run.
+# A pull request from the publishing account (keyrook-io) that passes is
+# merged, and the site is rebuilt through Cloudflare's deploy hook. Anything
+# else — another author, a change outside posts/, a custom.css — waits for
+# the owner. The full check still runs twice elsewhere: the writer runs the
+# desk's own checker locally before pushing, and Cloudflare's build runs the
+# same rules over every post before anything goes up.
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+    branches: [main]
+
+permissions:
+  contents: write
+  statuses: write
+  pull-requests: write
+
+concurrency:
+  group: news-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PR_NUMBER: ${{ github.event.pull_request.number }}
+      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+      AUTHOR: ${{ github.event.pull_request.user.login }}
+      IS_DRAFT: ${{ github.event.pull_request.draft }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci
+      - run: git fetch --no-tags origin "+refs/pull/${PR_NUMBER}/head"
+      - id: check
+        run: |
+          node scripts/light-check.mjs --base "${{ github.sha }}" --head "${HEAD_SHA}" > check-report.txt 2>&1
+          echo "exit=$?" >> "${GITHUB_OUTPUT}"
+      - name: Set the check status
+        if: always()
+        run: |
+          if [ "${{ steps.check.outputs.exit }}" = "0" ]; then STATE=success; DESC="The posts pass the light check"; else STATE=failure; DESC="See the comment for what stops the posts"; fi
+          gh api "repos/${GITHUB_REPOSITORY}/statuses/${HEAD_SHA}" -f state="${STATE}" -f context="news/checks" -f description="${DESC}" -f target_url="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}" >/dev/null
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Report and stop unless everything is green
+        if: always()
+        run: |
+          EXIT="${{ steps.check.outputs.exit }}"
+          if [ "${EXIT}" = "2" ]; then echo "NEEDS_OWNER=true" >> "${GITHUB_ENV}"; fi
+          if [ "${EXIT}" != "0" ]; then
+            gh pr comment "${PR_NUMBER}" --body-file check-report.txt
+            exit 1
+          fi
+          if [ "${AUTHOR}" != "keyrook-io" ]; then
+            gh pr comment "${PR_NUMBER}" --body "Checked: the posts pass the light check. This pull request is not from the publishing account, so it waits for the owner to merge it."
+            exit 1
+          fi
+          if [ "${IS_DRAFT}" = "true" ]; then
+            gh pr comment "${PR_NUMBER}" --body "Checked: the posts pass the light check. This is a draft, so nothing is merged until it is marked ready."
+            exit 1
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Merge the pull request
+        run: |
+          MERGED=$(gh api -X PUT "repos/${GITHUB_REPOSITORY}/pulls/${PR_NUMBER}/merge" -f merge_method=squash -f sha="${HEAD_SHA}" --jq .merged)
+          if [ "${MERGED}" != "true" ]; then echo "Merge did not happen (merged=${MERGED})."; exit 1; fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Rebuild the site
+        run: |
+          if [ -z "${HOOK}" ]; then
+            echo "No deploy hook configured: the owner rebuilds the site, or adds the CLOUDFLARE_DEPLOY_HOOK secret."
+            echo "HOOK_MISSING=true" >> "${GITHUB_ENV}"
+            exit 0
+          fi
+          curl -fsS -X POST "${HOOK}" >/dev/null
+        env:
+          HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+      - name: Wait until the posts answer live
+        run: |
+          SLUGS=$(git diff --name-only "${{ github.sha }}...${HEAD_SHA}" | awk -F/ '/^posts\// {print $2}' | sort -u | sed -E 's/^[0-9]{4}-[0-9]{2}-[0-9]{2}-//')
+          for slug in ${SLUGS}; do
+            ok=""
+            for i in $(seq 1 20); do
+              if curl -fsS -o /dev/null "https://keyrook.com/news/${slug}/"; then ok=1; break; fi
+              sleep 30
+            done
+            if [ -z "${ok}" ]; then echo "NOT_LIVE=${slug}" >> "${GITHUB_ENV}"; fi
+          done
+      - name: Comment what went up
+        if: always()
+        run: |
+          SLUGS=$(git diff --name-only "${{ github.sha }}...${HEAD_SHA}" | awk -F/ '/^posts\// {print $2}' | sort -u | sed -E 's/^[0-9]{4}-[0-9]{2}-[0-9]{2}-//')
+          BODY=$(for slug in ${SLUGS}; do echo "- https://keyrook.com/news/${slug}/"; done)
+          if [ -n "${NOT_LIVE}" ]; then
+            BODY="${BODY}"$'\n\n'"Merged, but not live after 10 minutes: ${NOT_LIVE}. The owner should look at the Worker's builds in Cloudflare."
+          fi
+          if [ "${HOOK_MISSING}" = "true" ]; then
+            BODY="${BODY}"$'\n\n'"Merged, but no deploy hook is configured: the site rebuilds when the owner triggers it, or once the CLOUDFLARE_DEPLOY_HOOK secret is added."
+          fi
+          {
+            echo "Published:"
+            echo ""
+            echo "${BODY}"
+            echo ""
+            echo "Light check:"
+            echo ""
+            cat check-report.txt
+          } > published-comment.txt
+          gh pr comment "${PR_NUMBER}" --body-file published-comment.txt
+        env:
+          GH_TOKEN: ${{ github.token }}
