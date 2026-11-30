@@ -1,7 +1,7 @@
 ---
 title: "Google says it is looking for ways to show less developer detail on Play Store"
 summary: "Google told Android Authority on 30 November it is exploring ways to minimise the developer details shown on Play Store listings, ahead of the 1 March 2027 display date; traders must declare by 1 February 2027."
-date: 2026-11-30T09:20:00Z
+date: 2026-11-30T09:15:00Z
 section: tech
 tags: [google, google-play, developers, privacy]
 layout: standard
