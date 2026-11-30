@@ -59,7 +59,14 @@ sources:
 
 The D-Link R95, a Wi-Fi 7 router for the home, carries four flaws that hand an attacker control of the device. Each one sits in the router's management service, and each lets a crafted request run operating-system commands on the router itself. No password is needed, the attack works over the network, and working exploit code is already public. There is no fixed firmware to install.
 
-![The D-Link R95 router, a white Wi-Fi 7 router with sculpted wing-shaped sides](d-link-r95-router.jpg "Image: D-Link")
+```gallery
+columns: 1
+wide: true
+items:
+  - file: "d-link-r95-router.jpg"
+    alt: "The D-Link R95 router, a white Wi-Fi 7 router with sculpted wing-shaped sides"
+    caption: "Image: D-Link"
+```
 
 ```stats
 wide: true
