@@ -1,7 +1,7 @@
 ---
 title: "Cracked iPhone Duo screen? Apple will now repair it instead of swapping the phone"
 summary: "From 28 November, Apple Stores can order iPhone Duo inner-display parts and repair a cracked screen instead of handing out a whole new phone; AppleCare+ Express Replacement still costs $99 in the US."
-date: 2026-11-30T09:20:00Z
+date: 2026-11-30T09:15:00Z
 section: tech
 tags: [apple, iphone-duo, repair]
 layout: split
