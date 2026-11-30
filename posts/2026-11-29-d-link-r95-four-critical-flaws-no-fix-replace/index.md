@@ -1,7 +1,8 @@
 ---
 title: "D-Link R95 has four critical flaws and no fix yet"
-summary: "Four command-injection flaws in the D-Link R95 router on firmware 1.04B04Beta let an attacker run commands without logging in. Three score 10.0, and no patch exists yet (29 Nov 2026)."
+summary: "Four command-injection flaws in the D-Link R95 router on firmware 1.04B04Beta let an attacker run commands without logging in. All four now score 10.0, and no patch exists yet (30 Nov 2026)."
 date: 2026-11-29T15:15:00Z
+updated: 2026-11-30T06:14:25Z
 section: patch-notes
 tags: [d-link, routers, vulnerabilities]
 layout: feature
@@ -11,7 +12,7 @@ cover: false
 pointsTitle: "In short"
 points:
   - "Four flaws in the R95 management interface let an attacker run operating-system commands on the router."
-  - "No login is needed, and working exploit code is public."
+  - "All four flaws now carry published records, each scoring 10.0, and working exploit code is public."
   - "There is no fixed firmware yet: keep the admin panel off the internet and plan a replacement."
 cves:
   - id: CVE-2026-138227
@@ -21,6 +22,9 @@ cves:
     affects: "D-Link R95, firmware 1.04B04Beta"
     cvss: 10.0
   - id: CVE-2026-138226
+    affects: "D-Link R95, firmware 1.04B04Beta"
+    cvss: 10.0
+  - id: CVE-2026-138355
     affects: "D-Link R95, firmware 1.04B04Beta"
     cvss: 10.0
 affects:
@@ -45,21 +49,34 @@ sources:
   - url: https://dlink.ca/products/d-link-be9500-tri-band-wi-fi-7-smart-router-r95
     title: "D-Link BE9500 Tri-Band Wi-Fi 7 Smart Router - R95"
     publisher: "D-Link"
+  - url: https://nvd.nist.gov/vuln/detail/CVE-2026-138355
+    title: "CVE-2026-138355 Detail"
+    publisher: "National Vulnerability Database"
+  - url: https://vuldb.com/vuln/445158
+    title: "CVE-2026-138355"
+    publisher: "VulDB"
 ---
 
 The D-Link R95, a Wi-Fi 7 router for the home, carries four flaws that hand an attacker control of the device. Each one sits in the router's management service, and each lets a crafted request run operating-system commands on the router itself. No password is needed, the attack works over the network, and working exploit code is already public. There is no fixed firmware to install.
 
-![The D-Link R95 router, a white Wi-Fi 7 router with sculpted wing-shaped sides](d-link-r95-router.jpg "Image: D-Link")
+```gallery
+columns: 1
+wide: true
+items:
+  - file: "d-link-r95-router.jpg"
+    alt: "The D-Link R95 router, a white Wi-Fi 7 router with sculpted wing-shaped sides"
+    caption: "Image: D-Link"
+```
 
 ```stats
 wide: true
-caption: "Figures from the NVD records published 29 November 2026"
+caption: "Figures from the NVD records published 29-30 November 2026"
 items:
   - value: "4"
     label: "Command-injection flaws"
     note: "One firmware build"
     tone: red
-  - value: "3"
+  - value: "4"
     label: "Scored 10.0 of 10"
     note: "Highest possible CVSS"
     tone: red
@@ -95,9 +112,11 @@ items:
     body: "CVE-2026-138226 — SetSecureDNSSettings. The URI field for the secure DNS server is passed to the operating system unchecked. CVSS 10.0."
   - title: "PPPoE validation"
     icon: shield
-    tone: yellow
-    body: "SetTriggerPPPoEValidate. A fourth flaw in the same service works through the Username field. Its CVE record has not been published yet."
+    tone: red
+    body: "CVE-2026-138355 — SetTriggerPPPoEValidate. A username written as a command runs as one, with no login needed. CVSS 10.0."
 ```
+
+The fourth flaw, in the PPPoE validation step, got its own published record on 30 November: CVE-2026-138355, also scored 10.0. It takes the username supplied during PPPoE setup and hands it to the operating system unchecked, so a value written as a command runs as one. That completes the set: every one of the four flaws now has a published record, and every one scores the maximum.
 
 ## The proof is public
 
@@ -120,7 +139,11 @@ items:
   - date: "29 Nov 2026"
     title: "Records published"
     tone: red
-    body: "NVD publishes records for three of the flaws, each with a CVSS score of 10.0. The fourth flaw still has no published record."
+    body: "NVD publishes records for three of the flaws, each with a CVSS score of 10.0."
+  - date: "30 Nov 2026"
+    title: "Fourth record published"
+    tone: red
+    body: "NVD publishes the record for the last flaw, CVE-2026-138355, also scoring 10.0. All four flaws now have published records."
 ```
 
 ## What to do now
