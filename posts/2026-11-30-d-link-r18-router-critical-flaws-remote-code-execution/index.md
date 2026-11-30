@@ -7,7 +7,6 @@ tags: [d-link, routers, vulnerabilities]
 layout: feature
 accent: red
 kicker: "No patch yet"
-cover: false
 pointsTitle: "In short"
 points:
   - "Four flaws in the R18 web server let an attacker run code on the router without logging in."
@@ -68,7 +67,6 @@ sources:
 
 The D-Link R18, a Wi-Fi 6 router for the home, carries four flaws that let an attacker take over the device from the network without signing in. Each one overflows a buffer in the router's web server, the part that serves its admin pages, and each can be triggered by a crafted request sent over the network. Working exploit code for the flaws is already public. A fifth, smaller flaw sits in the same code. There is no fixed firmware to install.
 
-![The D-Link R18 router, a white Wi-Fi 6 router with four external antennas](d-link-r18-router.png "Image: D-Link")
 
 ```stats
 wide: true
