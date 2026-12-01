@@ -45,9 +45,7 @@ When a USB storage device is plugged in, the kernel scans it automatically — b
 
 A rigged device can lie about those lengths. The lie lets it read up to 64 bytes of kernel stack memory back, and change a single byte of it at an offset it chooses. On its own that sounds small. Drivesec turned it into much more: the leaked memory defeats KASLR, the randomisation that hides where kernel code sits, and the one-byte change becomes a stepping stone to writing anywhere in kernel memory. The researchers built fake kernel data structures, and when the device is unplugged, the kernel runs a command the device supplied — as root.
 
-The attack is probabilistic: it does not work every time. But a failed attempt does not crash the machine, so the attacker can simply try again. In the demonstration, the first two attempts missed and the third ran `whoami` and `uname` as root on a Debian machine running kernel 6.12.22, with KASLR switched on, using a small programmable USB board called a Cynthion.
-
-![Drivesec's demonstration of USB2Shell running against a Debian machine](usb2shell-demo.mp4 "Fifty-four seconds. The first two attempts miss; the third runs whoami as root.")
+The attack is probabilistic: it does not work every time. But a failed attempt does not crash the machine, so the attacker can simply try again. [Drivesec's own site carries the 54-second demonstration](https://usb2shell.com/): the first two attempts miss, and the third runs `whoami` and `uname` as root on a Debian machine running kernel 6.12.22, with KASLR switched on, using a small programmable USB board called a Cynthion.
 
 ## Who is actually at risk
 
