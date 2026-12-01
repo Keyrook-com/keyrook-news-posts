@@ -56,7 +56,7 @@ The timing matters: a call for limits carries more weight from a lab that says i
 
 ## Same day, different machinery
 
-Anthropic's answer, published hours earlier, goes further in a different direction. Where OpenAI asks developers to set shared standards together, Amodei asks for a law — with mandatory testing that can block a model, evaluators embedded inside labs, and a waiting period before a far more capable model may help build its successor. Anthropic also delayed its next training run by at least six weeks, from November to January. [Read the details in our report on Anthropic's delay](/news/anthropic-delays-claude-training-january-safety-speed-limit/)
+Anthropic's answer, published hours earlier, goes further in a different direction. Where OpenAI asks developers to set shared standards together, Amodei asks for a law — with mandatory testing that can block a model, evaluators embedded inside labs, and a waiting period before a far more capable model may help build its successor. Anthropic also delayed its next training run by at least six weeks, from November to January. [Read the details in our report on Anthropic's delay](https://keyrook.com/news/anthropic-delays-claude-training-january-safety-speed-limit/)
 
 ```compare
 wide: true
