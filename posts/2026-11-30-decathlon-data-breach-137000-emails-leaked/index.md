@@ -2,6 +2,7 @@
 title: "Decathlon breach exposes 137,535 customer emails from French online orders"
 summary: "Decathlon confirmed a breach at an external partner exposed 137,535 customer email addresses from French online orders, with names, phone numbers and delivery details dating back to 2021."
 date: 2026-11-30T06:05:00Z
+updated: "2026-12-01T18:00:00Z"
 section: breach-watch
 tags: [breach, decathlon, phishing, france, retail]
 layout: standard
@@ -14,7 +15,7 @@ points:
   - "The files include order and delivery details going back to 2021, including notes left for couriers."
   - "Expect phishing messages that quote real order details — check before clicking anything."
 affects:
-  - { name: Decathlon, logo: decathlon }
+  - { name: Decathlon }
 image:
   file: "decathlon-store.jpg"
   alt: "A Decathlon sports store front with the retailer's blue branding"
