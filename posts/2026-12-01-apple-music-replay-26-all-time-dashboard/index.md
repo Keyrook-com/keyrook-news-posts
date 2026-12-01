@@ -86,7 +86,13 @@ series:
 
 Bad Bunny's seven entries include "DtMF" at number six, after a year that ran from his album through a Super Bowl halftime show in February. On Shazam's side, HUGEL took the top two spots on the year's Top 100: Shazam with "Jamaican (Bam Bam)" and "Movin' To The Sun".
 
-![Apple Music's Replay All Time dashboard showing total listening time, top artists, top songs and top albums across a subscriber's whole history](replay-top-songs.jpg "Replay All Time, in pictures. Image: Apple")
+```gallery
+caption: "Replay All Time, in pictures"
+items:
+  - file: "replay-top-songs.jpg"
+    alt: "Apple Music's Replay All Time dashboard showing total listening time, top artists, top songs and top albums across a subscriber's whole history"
+    caption: "Image: Apple"
+```
 
 ## How to open yours
 
