@@ -43,7 +43,12 @@ The bet rests on a shift in how AI runs. Graphics processors have dominated the 
 
 Nuvacore expects to design and manufacture its first chip in under two years, and is weighing Intel, Samsung and TSMC as its contract manufacturer. It already employs about 140 people across four offices, including Silicon Valley and Austin, and plans to hire roughly 200 more chip designers with the new money.
 
-![Nuvacore's tagline graphic reading The CPU core, rebuilt for the AI era](cpu-core-rebuilt-ai-era.png "Image: Nuvacore")
+```gallery
+items:
+  - file: "cpu-core-rebuilt-ai-era.png"
+    alt: "Nuvacore's tagline graphic reading The CPU core, rebuilt for the AI era"
+    caption: "Image: Nuvacore"
+```
 
 ## A crowded, expensive race
 
