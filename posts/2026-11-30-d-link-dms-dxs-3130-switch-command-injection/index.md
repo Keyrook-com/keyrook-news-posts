@@ -2,6 +2,7 @@
 title: "D-Link DMS-3130 and DXS-3130 switches hit by three command injection flaws"
 summary: "Three remote command injection flaws, scored up to 9.9, affect D-Link DMS-3130 and DXS-3130 switches on firmware 1.20.P006. No fix is available yet, and exploits are public."
 date: 2026-11-30T06:10:00Z
+updated: "2026-12-01T18:00:00Z"
 section: patch-notes
 tags: [d-link, switches, command-injection, firmware]
 layout: standard
@@ -24,8 +25,8 @@ cves:
     affects: "D-Link DMS-3130 and DXS-3130, firmware 1.20.P006"
     cvss: 9.9
 affects:
-  - { name: "D-Link DMS-3130", logo: dlink }
-  - { name: "D-Link DXS-3130", logo: dlink }
+  - { name: "D-Link DMS-3130" }
+  - { name: "D-Link DXS-3130" }
 image:
   file: "dms-3130.png"
   alt: "Front view of a D-Link DMS-3130 series managed switch"

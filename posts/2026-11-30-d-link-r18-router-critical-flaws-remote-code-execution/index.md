@@ -2,6 +2,7 @@
 title: "D-Link R18 has four critical flaws and no fix yet"
 summary: "Four flaws scoring 10.0 in the D-Link R18 router on firmware 1.20.B01 let an attacker run code without logging in. Public exploit code exists, and no patch is available (30 Nov 2026)."
 date: 2026-11-30T06:10:00Z
+updated: "2026-12-01T18:00:00Z"
 section: patch-notes
 tags: [d-link, routers, vulnerabilities]
 layout: feature
@@ -30,7 +31,6 @@ cves:
     cvss: 5.3
 affects:
   - name: "D-Link R18"
-    logo: dlink
 image:
   file: "d-link-r18-router.png"
   alt: "The D-Link R18 router, a white Wi-Fi 6 router with four external antennas"
