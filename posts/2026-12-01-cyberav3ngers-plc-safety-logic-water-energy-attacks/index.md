@@ -97,7 +97,16 @@ Unit 42 traced the operation to a stable set of servers leased from European vir
 
 The infrastructure was built in clusters. The first, in the Netherlands, ran a commercial engineering workstation environment for 13 months across at least nine addresses. A second cluster of eight identical machines was cloned from a single disk image and split between the Netherlands and Bulgaria. A standalone workstation in Switzerland was assembled one vendor system at a time between March and July 2026: an OPC-UA discovery server in March, engineering consoles in April, EtherNet/IP in May, and a SCADA gateway in June.
 
-![The actor's staged infrastructure, with clusters in the Netherlands, Bulgaria and Switzerland](infrastructure.png "Infrastructure diagram from Unit 42's research")
+```markdown
+gallery
+columns: 1
+wide: true
+caption: "The actor's staged infrastructure, with clusters in the Netherlands, Bulgaria and Switzerland"
+items:
+  - file: "infrastructure.png"
+    alt: "Diagram of the actor's staged infrastructure, with clusters in the Netherlands, Bulgaria and Switzerland"
+    caption: "Image: Palo Alto Networks Unit 42"
+```
 
 The most durable clue for defenders is not an address — the servers rotate and go offline quickly — but a certificate. The actor's hosts served a self-signed remote desktop certificate with the subject name WIN-UIFT12B70G4, and Unit 42 found only 11 such certificates anywhere on the internet. Each host regenerated its own copy, so the fingerprints differ, but the shared name betrays a common Windows image deployed across the whole fleet. A standing watch on certificate transparency for that name, and for the second name DESKTOP-BOE5MUC, will surface a freshly provisioned host in the short window before it is rotated away.
 
