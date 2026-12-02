@@ -57,7 +57,15 @@ The on-demand merger has been coming since 2023, when Disney first put a Hulu ta
 
 Later in the week, Disney will add the option to buy and stream premium add-ons such as Starz and select Paramount+ with Showtime content without leaving Disney+. More Hulu + Live TV features will follow over the coming months.
 
-![A tablet showing the rebuilt Hulu + Live TV DVR screen, with Browse, Guide and DVR tabs](disney-dvr.png "The rebuilt DVR: watch while recording, and see what is coming up.")
+```gallery
+columns: 1
+wide: true
+caption: "The rebuilt DVR inside Disney+"
+items:
+  - file: "disney-dvr.png"
+    alt: "A tablet showing the rebuilt Hulu + Live TV DVR screen, with Browse, Guide and DVR tabs"
+    caption: "Watch while recording, and see what is coming up"
+```
 
 ## Why now
 
