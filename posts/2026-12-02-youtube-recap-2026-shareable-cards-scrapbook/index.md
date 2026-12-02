@@ -72,19 +72,15 @@ items:
     tone: red
     body: "Up to thirteen cards visualise your year, from daily rhythms and monthly eras to top interests, podcasts, movie genres and Shorts topics."
   - title: "Scratch-off trivia"
-    icon: sparkles
     tone: yellow
     body: "Three questions quiz you on what you actually watched this year, with answers to reveal as you play."
   - title: "Six-year scrapbook"
-    icon: book
     tone: blue
     body: "A visual timeline reaches back up to six years, labelling each one — your most creative year, your most focused, your most exploratory."
   - title: "Top-fan badges"
-    icon: badge
     tone: green
     body: "Rank among a creator's top 5,000 fans, or count as an early subscriber, and your Recap shows a badge you can share."
   - title: "Music Recap"
-    icon: music
     tone: neutral
     body: "Your top artists and songs appear in Recap, with a fuller breakdown in the YouTube Music app."
   - title: "Made to share"
