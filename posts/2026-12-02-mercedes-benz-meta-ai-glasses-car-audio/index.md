@@ -1,7 +1,7 @@
 ---
 title: "Mercedes-Benz will send your calls to Meta AI glasses while the radio keeps playing"
 summary: "Mercedes-Benz and Meta will route navigation, texts, the car assistant and private calls to Meta AI glasses, while music stays on the cabin speakers. The US rollout starts in 2027 on MB.OS cars with a front passenger display."
-date: 2026-12-02T09:10:00Z
+date: 2026-12-02T09:08:00Z
 section: tech
 tags: [mercedes-benz, meta, ai-glasses, cars]
 layout: split
