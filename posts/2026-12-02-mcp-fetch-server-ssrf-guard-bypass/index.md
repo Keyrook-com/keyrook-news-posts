@@ -1,7 +1,7 @@
 ---
 title: "AI fetch tool's SSRF guard missed hex IPv6 addresses — update to 1.2.0"
 summary: "mcp-fetch-server 1.2.0 closes a critical SSRF bypass that let attacker-chosen web addresses reach internal services and cloud metadata. The fix shipped 25 November; the CVE record was published 2 December."
-date: 2026-12-02T09:08:00Z
+date: 2026-12-02T09:07:30Z
 section: patch-notes
 tags: [mcp, ai-agents, ssrf, npm]
 layout: standard
