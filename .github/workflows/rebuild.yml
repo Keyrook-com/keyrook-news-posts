@@ -4,10 +4,12 @@ name: Rebuild
 # rebuild is the whole of /news/, on Cloudflare's free plan, whose 3,000
 # build minutes a month a rebuild for every post would use up (forty posts on
 # a busy day, two to three minutes each). On the hour, and by hand from the
-# Actions tab: if posts/ changed since the last rebuild that went up (the tag
-# site-built), Cloudflare's deploy hook is called once, and when the newest
-# post answers, the tag moves to what went up. If it does not answer, the tag
-# stays, and the next hour calls the hook again.
+# Actions tab: if posts/ changed since the last rebuild (the tag site-built),
+# Cloudflare's deploy hook is called once and the tag moves at once. The build
+# holds back a post that breaks a rule and publishes the rest, so a held post
+# must not call it again every hour: it goes up with the first rebuild after
+# it is put right. Then the newest post is watched for 20 minutes; if it does
+# not answer, the run fails, and GitHub's email says to look at the build log.
 
 on:
   schedule:
@@ -45,31 +47,24 @@ jobs:
           echo "rebuild=true" >> "${GITHUB_OUTPUT}"
           echo "newest=${NEWEST}" >> "${GITHUB_OUTPUT}"
           echo "posts/ changed in $(git rev-list --count "${RANGE}" -- posts/) commit(s) since ${LAST:-the start}; newest post: ${NEWEST:-none}."
-      - name: Call Cloudflare's deploy hook
+      - name: Call Cloudflare's deploy hook, and mark what it builds
         if: steps.changed.outputs.rebuild == 'true'
         run: |
           if [ -z "${HOOK}" ]; then echo "The CLOUDFLARE_DEPLOY_HOOK secret is missing."; exit 1; fi
           curl -fsS -X POST "${HOOK}" >/dev/null
-        env:
-          HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
-      - name: Wait for it to go up, then mark it
-        if: steps.changed.outputs.rebuild == 'true'
-        run: |
-          if [ -n "${NEWEST}" ]; then
-            for i in $(seq 1 40); do
-              code=$(curl -s -o /dev/null -w '%{http_code}' "https://keyrook.com/news/${NEWEST}/")
-              if [ "${code}" = "200" ] || [ "${code}" = "410" ]; then break; fi
-              sleep 30
-            done
-            if [ "${code}" != "200" ] && [ "${code}" != "410" ]; then
-              echo "https://keyrook.com/news/${NEWEST}/ still answers ${code} after 20 minutes: the build failed or is late. The next hour calls the hook again; the keyrook-news Worker's builds in Cloudflare say why."
-              exit 1
-            fi
-          else
-            # Only posts already up changed: nothing new to wait for.
-            sleep 300
-          fi
           git tag -f site-built HEAD
           git push -f origin refs/tags/site-built
+        env:
+          HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+      - name: See the newest post go up
+        if: steps.changed.outputs.rebuild == 'true' && steps.changed.outputs.newest != ''
+        run: |
+          for i in $(seq 1 40); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "https://keyrook.com/news/${NEWEST}/")
+            if [ "${code}" = "200" ] || [ "${code}" = "410" ]; then exit 0; fi
+            sleep 30
+          done
+          echo "https://keyrook.com/news/${NEWEST}/ still answers ${code} after 20 minutes: the build held it back for breaking a rule, or failed. The keyrook-news Worker's build log in Cloudflare says which. A held post goes up with the first rebuild after it is put right."
+          exit 1
         env:
           NEWEST: ${{ steps.changed.outputs.newest }}
