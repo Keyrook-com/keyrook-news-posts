@@ -1,18 +1,18 @@
 ---
 title: "LimeSurvey: expired password reset keys still allow account takeover — no patch yet"
-summary: "Hai lỗ hổng LimeSurvey công bố ngày 2 tháng 12: khóa đặt lại mật khẩu hết hạn vẫn dùng được để chiếm tài khoản mà không cần đăng nhập, và lỗi rò rỉ dữ liệu người tham gia khảo sát. Chỉ lỗi thứ hai đã có bản vá."
+summary: "Two LimeSurvey flaws disclosed on 2 December: an expired password reset key can still be used to take over an account without signing in, and a survey participant data leak. Only the second has a patch."
 date: 2026-12-03T05:55:00Z
-updated: 2026-12-03T06:49:00Z
+updated: "2026-12-03T07:23:26Z"
 section: patch-notes
 tags: [limesurvey, vulnerabilities, patch]
 layout: feature
 accent: red
-kicker: "Chưa có bản vá"
+kicker: "No patch yet"
 toc: true
 points:
-  - "CVE-2026-142254 (9.1): khóa đặt lại mật khẩu hết hạn vẫn được chấp nhận trong những cửa sổ lặp lại mỗi tháng, cho phép chiếm tài khoản mà không cần đăng nhập."
-  - "CVE-2026-141590 (8.6): người dùng đã đăng nhập có thể sao chép bảng người tham gia của khảo sát khác, lấy tên, email và mã truy cập trả lời."
-  - "Chưa có bản vá cho CVE-2026-142254; CVE-2026-141590 đã được sửa trong LimeSurvey 7.10.0."
+  - "CVE-2026-142254 (9.1): an expired password reset key is still accepted inside windows that repeat every month, letting an attacker take over an account without signing in."
+  - "CVE-2026-141590 (8.6): a signed-in user can copy the participant table of another survey, taking names, emails and answer access codes."
+  - "There is no patch yet for CVE-2026-142254; CVE-2026-141590 was fixed in LimeSurvey 7.10.0."
 cves:
   - id: CVE-2026-142254
     affects: "LimeSurvey"
@@ -24,8 +24,8 @@ affects:
   - name: "LimeSurvey"
 image:
   file: "limesurvey-editor-screenshot.jpg"
-  alt: "Trình soạn khảo sát của LimeSurvey"
-  caption: "Trình soạn khảo sát của LimeSurvey. Ảnh: LimeSurvey"
+  alt: "The LimeSurvey survey editor"
+  caption: "The LimeSurvey survey editor. Image: LimeSurvey"
 sources:
   - url: "https://www.vulncheck.com/advisories/limesurvey-through-7.12.1-261125-expired-reset-key-acceptance-via-newpassword"
     title: "LimeSurvey through 7.12.1+261125 Expired Reset Key Acceptance via newPassword"
@@ -45,51 +45,51 @@ sources:
 related: [security]
 ---
 
-LimeSurvey, nền tảng khảo sát mã nguồn mở được nhiều trường đại học, cơ quan nhà nước và tổ chức nghiên cứu tự vận hành, dính hai lỗ hổng nghiêm trọng mà VulnCheck công bố ngày 2 tháng 12. Lỗi nặng nhất cho phép kẻ tấn công dùng lại một khóa đặt lại mật khẩu đã hết hạn để chiếm tài khoản — không cần đăng nhập, không cần biết mật khẩu cũ. Tính đến ngày 3 tháng 12, lỗi này vẫn chưa có bản vá.
+LimeSurvey, the open-source survey platform run by many universities, government agencies and research organisations, has two serious flaws that VulnCheck disclosed on 2 December. The worst lets an attacker reuse an expired password reset key to take over an account — no sign-in, no need to know the old password. As of 3 December, there is still no patch for it.
 
 ```stats
 wide: true
-caption: "Hai lỗ hổng LimeSurvey, công bố ngày 2 tháng 12, 2026"
+caption: "Two LimeSurvey flaws, disclosed on 2 December 2026"
 items:
   - value: "9.1"
     label: "CVE-2026-142254"
-    note: "Chưa có bản vá"
+    note: "No patch yet"
     tone: red
   - value: "8.6"
     label: "CVE-2026-141590"
-    note: "Đã sửa trong 7.10.0"
+    note: "Fixed in 7.10.0"
     tone: yellow
-  - value: "48 giờ"
-    label: "Hạn dùng của khóa"
-    note: "Theo thiết kế"
+  - value: "48 hours"
+    label: "Key validity"
+    note: "By design"
     tone: neutral
 ```
 
-## Khóa hết hạn vẫn mở được cửa
+## An expired key still opens the door
 
-Quy trình đặt lại mật khẩu của LimeSurvey gửi cho người dùng một liên kết chứa khóa xác nhận. Theo thiết kế, khóa này chỉ có hiệu lực 48 giờ. Lỗi nằm ở đoạn mã kiểm tra hạn trong hàm `newPassword`: hệ thống tính khoảng cách giữa ngày hết hạn và thời điểm hiện tại, nhưng chỉ đọc phần ngày trong kết quả — bỏ qua phần tháng và năm.
+LimeSurvey's password reset sends the user a link containing a confirmation key. By design, the key is valid for 48 hours. The flaw is in the expiry check inside the `newPassword` function: the system works out the gap between the expiry date and the current time, but reads only the day part of the result — ignoring the month and the year.
 
-Hệ quả là một khóa hết hạn từ lâu có thể được tính nhầm thành chỉ mới hết hạn vài giờ. Cụ thể, khóa hết hạn khoảng 31–33 ngày trước sẽ được tính thành 0–48 giờ và được chấp nhận; hiện tượng này lặp lại sau mỗi tháng, chẳng hạn khóa hết hạn 62–64 ngày trước cũng rơi vào cùng một cửa sổ. Kẻ tấn công chỉ cần giữ một khóa cũ chưa dùng — lấy từ email đặt lại mật khẩu hay thư mời đã gửi đi từ trước — rồi gửi lại đúng vào một trong những cửa sổ đó để đặt mật khẩu mới và chiếm tài khoản. Nạn nhân không cần bấm vào bất cứ thứ gì.
+The result is that a key that expired long ago can be misread as having expired only a few hours earlier. In practice, a key that expired about 31–33 days earlier is counted as 0–48 hours old and accepted; the same thing repeats every month, so a key that expired 62–64 days earlier falls into the same window. An attacker only needs to keep an old, unused key — taken from a reset email or an invitation sent earlier — and send it again inside one of those windows to set a new password and take over the account. The victim does not need to click anything.
 
-Phạm vi ảnh hưởng bao trùm mọi phiên bản tới 7.12.1. Bản 7.13.0 ra mắt ngày 30 tháng 11 không nhắc tới cách sửa cho lỗi này, và đoạn mã kiểm tra hạn bị lỗi vẫn còn trong mã nguồn hiện tại của dự án. Chưa có báo cáo về việc lỗi bị khai thác ngoài thực tế. Diễn biến: LimeSurvey 7.10.0 sửa CVE-2026-141590 ngày 9 tháng 11, bản 7.13.0 ra mắt ngày 30 tháng 11 mà không sửa CVE-2026-142254, rồi VulnCheck công bố cả hai CVE ngày 2 tháng 12.
+Every version up to 7.12.1 is affected. Version 7.13.0, released on 30 November, does not mention a fix for this flaw, and the faulty expiry check is still in the project's current source code. There are no reports of the flaw being exploited in the wild. The timeline: LimeSurvey 7.10.0 fixed CVE-2026-141590 on 9 November, version 7.13.0 came out on 30 November without fixing CVE-2026-142254, and VulnCheck disclosed both CVEs on 2 December.
 
-## Lỗi thứ hai: rò rỉ bảng người tham gia
+## The second flaw: a participant table leak
 
-Lỗi còn lại, CVE-2026-141590, ảnh hưởng LimeSurvey 6.16.0 tới trước 7.10.0. Hàm khôi phục bảng người tham gia trong `Tokens.php` không kiểm tra quyền đầy đủ: một người dùng đã đăng nhập có thể gửi yêu cầu khôi phục với tên bảng của một khảo sát khác để sao chép toàn bộ bảng người tham gia của khảo sát đó — gồm tên, email, thuộc tính và cả mã truy cập hợp lệ để gửi câu trả lời. Lỗi này đã được sửa trong LimeSurvey 7.10.0, phát hành ngày 9 tháng 11.
+The other flaw, CVE-2026-141590, affects LimeSurvey 6.16.0 up to before 7.10.0. The participant table restore function in `Tokens.php` does not check permissions properly: a signed-in user can send a restore request naming another survey's table and copy that survey's whole participant table — names, emails, attributes and valid access codes for submitting answers. The flaw was fixed in LimeSurvey 7.10.0, released on 9 November.
 
-## Cần làm gì ngay
+## What to do now
 
 ```steps
-title: "Hành động cho quản trị viên LimeSurvey"
+title: "Actions for LimeSurvey administrators"
 items:
-  - title: "Nâng cấp lên 7.10.0 trở lên"
-    body: "Bản 7.10.0 đóng CVE-2026-141590; nên lên bản mới nhất để nhận các sửa khác."
-  - title: "Vô hiệu hóa khóa đặt lại mật khẩu cũ"
-    body: "Xóa các khóa xác nhận chưa dùng còn lưu trong bảng người dùng, rồi yêu cầu người dùng xin liên kết mới và dùng ngay."
-  - title: "Rà soát nhật ký đổi mật khẩu"
-    body: "Tìm lần đổi mật khẩu bất thường gần đây và đặt lại mật khẩu cho tài khoản nghi ngờ bị chiếm."
-  - title: "Theo dõi bản vá cho CVE-2026-142254"
-    body: "Chưa có bản vá; kiểm tra bản phát hành mới của LimeSurvey và cập nhật ngay khi có."
+  - title: "Upgrade to 7.10.0 or later"
+    body: "Version 7.10.0 closes CVE-2026-141590; move to the latest release to pick up other fixes."
+  - title: "Disable old password reset keys"
+    body: "Delete unused confirmation keys still stored in the user table, then ask users to request a fresh link and use it at once."
+  - title: "Review the password-change log"
+    body: "Look for unusual recent password changes and reset the password of any account suspected of being taken over."
+  - title: "Watch for a patch for CVE-2026-142254"
+    body: "There is no patch yet; check LimeSurvey's new releases and update as soon as one appears."
 ```
 
-Quản trị viên cũng nên hạn chế truy cập trang quản trị từ mạng ngoài trong lúc chờ bản vá, vì kẻ tấn công chỉ cần một khóa cũ là đủ — không cần tài khoản, không cần nạn nhân hợp tác.
+Administrators should also limit access to the admin page from outside networks while waiting for a patch, since an attacker needs only one old key — no account, and no help from a victim.

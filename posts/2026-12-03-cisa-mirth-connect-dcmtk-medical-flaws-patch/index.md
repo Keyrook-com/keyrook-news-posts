@@ -1,18 +1,18 @@
 ---
 title: "CISA warns hospitals: a 9.8 flaw in Mirth Connect and a 9.1 flaw in medical imaging toolkit DCMTK"
-summary: "CISA công bố hai khuyến cáo y tế ngày 1 tháng 12 với năm lỗ hổng, trong đó có lỗi mật khẩu mặc định 9.8 trong Mirth Connect và lỗi thiếu kiểm tra quyền 9.1 trong DCMTK. Bệnh viện nên vá và khóa cổng API ngay."
+summary: "CISA issued two medical advisories on 1 December covering five flaws, including a 9.8 default-password flaw in Mirth Connect and a 9.1 authorization flaw in DCMTK. Hospitals should patch and lock down the API port now."
 date: 2026-12-03T03:00:00Z
-updated: 2026-12-03T06:49:00Z
+updated: "2026-12-03T07:23:26Z"
 section: patch-notes
 tags: [cisa, mirth-connect, healthcare, dicom]
 layout: feature
 accent: red
-kicker: "Cảnh báo bệnh viện"
+kicker: "Hospital warning"
 points:
-  - "CISA công bố hai khuyến cáo y tế ngày 1 tháng 12, bao phủ năm lỗ hổng trong phần mềm bệnh viện."
-  - "Lỗi nặng nhất, 9.8, nằm ở Mirth Connect: mật khẩu quản trị mặc định còn nguyên và cổng API mở ra mạng."
-  - "Lỗi 9.1 trong bộ công cụ ảnh DCMTK cho phép kẻ tấn công xóa và thay thế ảnh chẩn đoán đã lưu."
-  - "Chưa ghi nhận khai thác ngoài thực tế, nhưng cả hai đều có bản vá — cập nhật và đừng để hệ thống y tế lộ ra Internet."
+  - "CISA published two medical advisories on 1 December, covering five flaws in hospital software."
+  - "The worst, at 9.8, is in Mirth Connect: a default admin password left in place and an API port open to the network."
+  - "A 9.1 flaw in the DCMTK imaging toolkit lets an attacker delete and replace stored diagnostic images."
+  - "No exploitation in the wild has been recorded, but both have patches — update, and keep medical systems off the Internet."
 cves:
   - id: CVE-2026-128050
     affects: "NextGen Healthcare Mirth Connect"
@@ -34,7 +34,7 @@ affects:
   - name: "OFFIS DCMTK"
 image:
   file: "cisa-seal.png"
-  alt: "Con dấu của Cơ quan An ninh mạng và Hạ tầng Hoa Kỳ (CISA)"
+  alt: "The seal of the U.S. Cybersecurity and Infrastructure Security Agency (CISA)"
   caption: "Image: CISA"
 sources:
   - url: https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01
@@ -46,70 +46,70 @@ sources:
 related: [security]
 ---
 
-Cơ quan An ninh mạng và Hạ tầng Hoa Kỳ (CISA) đã công bố hai khuyến cáo y tế trong cùng ngày 1 tháng 12 năm 2026, bao phủ năm lỗ hổng trong phần mềm mà bệnh viện và phòng khám dùng để chuyển dữ liệu bệnh nhân và ảnh chẩn đoán. Hai trong năm lỗi được chấm nghiêm trọng, và cả hai đều có bản vá sẵn. CISA cho biết chưa ghi nhận vụ khai thác nào nhắm vào các lỗi này, nhưng chúng nằm trong hệ thống xử lý dữ liệu sức khỏe nên đội công nghệ của bệnh viện cần xử lý trong đợt bảo trì gần nhất.
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) published two medical advisories on the same day, 1 December 2026, covering five flaws in software that hospitals and clinics use to move patient data and diagnostic images. Two of the five flaws are rated severe, and both have patches ready. CISA said it has seen no exploitation targeting these flaws, but they sit in systems that handle health data, so hospital IT teams should deal with them in the next maintenance window.
 
 ```stats
 wide: true
 items:
   - value: "5"
-    label: "Lỗ hổng được cảnh báo"
+    label: "Flaws flagged"
     tone: red
   - value: "9.8"
-    label: "Điểm cao nhất"
+    label: "Highest score"
     tone: red
   - value: "2"
-    label: "Khuyến cáo y tế"
+    label: "Medical advisories"
     tone: blue
   - value: "0"
-    label: "Vụ khai thác đã biết"
+    label: "Known exploitations"
     tone: green
 ```
 
-## Mirth Connect: mật khẩu mặc định mở đường chạy mã
+## Mirth Connect: a default password opens the way to running code
 
-Mirth Connect là phần mềm tích hợp y tế, dùng để chuyển dữ liệu giữa các hệ thống bệnh viện. Lỗi nặng nhất, CVE-2026-128050, được chấm 9.8, xuất phát từ một sai sót quen thuộc: khi cài đặt mới Mirth Connect, Open Integration Engine hoặc BridgeLink, mật khẩu quản trị mặc định vẫn còn nguyên, và cổng giao diện lập trình của hệ thống lại mở ra mạng. Kẻ tấn công từ xa chỉ cần đăng nhập bằng mật khẩu mặc định đó là có thể tạo các kênh tích hợp chạy đoạn mã tùy ý trên máy chủ.
+Mirth Connect is healthcare integration software, used to move data between hospital systems. The worst flaw, CVE-2026-128050, scored 9.8, comes from a familiar mistake: on a fresh install of Mirth Connect, Open Integration Engine or BridgeLink, the default admin password is still in place, and the system's API port is open to the network. A remote attacker only needs to sign in with that default password to create integration channels that run arbitrary code on the server.
 
-Phiên bản 4.7.0 của Mirth Connect đã sửa lỗi này bằng cách tắt tính năng chạy mã trong kênh theo mặc định trên toàn máy chủ; quản trị viên phải bật lại bằng tay nếu thực sự cần. BridgeLink sửa trong bản 26.3.1, còn Open Integration Engine sửa trong bản 4.6.1.
+Mirth Connect version 4.7.0 fixes this by switching off code execution in channels by default across the whole server; administrators must switch it back on by hand if they really need it. BridgeLink fixed it in 26.3.1, and Open Integration Engine in 4.6.1.
 
-Cùng khuyến cáo còn hai lỗi khác trong cùng nhóm sản phẩm. CVE-2026-128062, chấm 6.5, cho thấy bản cài đặt mặc định không đặt ra yêu cầu tối thiểu nào về độ dài hay độ phức tạp của mật khẩu. CVE-2026-128061, chấm 6.4, là mật khẩu kho khóa mặc định còn nguyên trong ảnh Docker chính thức của Mirth Connect và trong BridgeLink. Cả hai đều khiến mật khẩu yếu hoặc đoán được trở thành cửa vào hệ thống.
+The same advisory carries two more flaws in the same product family. CVE-2026-128062, scored 6.5, shows that the default install sets no minimum requirement for password length or complexity. CVE-2026-128061, scored 6.4, is a default keystore password still in place in the official Mirth Connect Docker image and in BridgeLink. Both let a weak or guessable password become a way into the system.
 
-## DCMTK: kẻ tấn công có thể thay thế ảnh chẩn đoán
+## DCMTK: an attacker could swap stored diagnostic images
 
-Khuyến cáo thứ hai nhắm vào OFFIS DCMTK, bộ công cụ xử lý ảnh y khoa theo chuẩn DICOM mà nhiều hệ thống lưu trữ và xem ảnh chẩn đoán dùng làm nền tảng. Lỗi CVE-2026-125130, chấm 9.1, là lỗi thiếu kiểm tra quyền: kẻ tấn công không cần đăng nhập cũng có thể xóa các đối tượng đã lưu trong khu vực lưu trữ chỉ đọc, rồi chèn đối tượng khác vào chỗ đó. Nói cách khác, ảnh chẩn đoán đã lưu có thể bị thay bằng ảnh khác mà hệ thống vẫn tin là thật.
+The second advisory targets OFFIS DCMTK, the DICOM medical imaging toolkit that many systems for storing and viewing diagnostic images build on. The flaw CVE-2026-125130, scored 9.1, is a missing authorization check: an attacker needs no login to delete objects stored in a read-only storage area, then insert a different object in their place. In other words, a stored diagnostic image could be swapped for another image while the system still trusts it as genuine.
 
-Lỗi thứ hai trong DCMTK, CVE-2026-126500, chấm 5.9, nằm ở cơ chế dọn dẹp theo hạn mức: khi xóa nghiên cứu cũ nhất, hệ thống so sánh mã nghiên cứu theo từng phần chữ, nên có thể xóa nhầm thêm các bản ghi khác. Cả hai lỗi ảnh hưởng bộ công cụ DCMTK từ phiên bản 3.5.4 tới 3.7.0, và nhà cung cấp cho biết bản sửa đã nằm trong các bản ghi mới nhất của mã nguồn.
+The second DCMTK flaw, CVE-2026-126500, scored 5.9, sits in the quota-based cleanup mechanism: when deleting the oldest study, the system compares study codes character by character, so it can wrongly delete additional records. Both flaws affect DCMTK from version 3.5.4 to 3.7.0, and the vendor says the fix is already in the latest commits of the source code.
 
 ```chart
 type: hbar
-title: "Năm lỗ hổng theo điểm CVSS"
+title: "Five flaws by CVSS score"
 unit: "CVSS"
 source: "CISA"
 labels: ["CVE-2026-128050", "CVE-2026-125130", "CVE-2026-128062", "CVE-2026-128061", "CVE-2026-126500"]
 series:
-  - name: "Điểm CVSS"
+  - name: "CVSS score"
     values: [9.8, 9.1, 6.5, 6.4, 5.9]
 ```
 
-## Cần làm gì
+## What to do
 
 ```steps
-title: "Vá hệ thống y tế"
+title: "Patch the medical systems"
 items:
-  - title: "Cập nhật Mirth Connect"
-    body: "Nâng cấp Mirth Connect lên 4.7.0, BridgeLink lên 26.3.1 và Open Integration Engine lên 4.6.1, rồi đổi mọi mật khẩu mặc định còn sót lại."
-  - title: "Cập nhật DCMTK"
-    body: "Lấy bản mới nhất của bộ công cụ DCMTK có chứa bản sửa, rồi kiểm tra các bản ghi ảnh đã lưu có dấu hiệu bị thay đổi hay không."
-  - title: "Khóa cổng API khỏi mạng ngoài"
-    body: "Đảm bảo cổng giao diện lập trình của Mirth Connect không lộ ra Internet, và đặt hệ thống sau tường lửa, tách khỏi mạng văn phòng."
-  - title: "Đặt quy tắc mật khẩu"
-    body: "Đặt yêu cầu tối thiểu về độ dài và độ phức tạp cho mật khẩu trong tập tin cấu hình, và thay mật khẩu kho khóa mặc định bằng giá trị ngẫu nhiên."
+  - title: "Update Mirth Connect"
+    body: "Upgrade Mirth Connect to 4.7.0, BridgeLink to 26.3.1 and Open Integration Engine to 4.6.1, then change any default passwords still left in place."
+  - title: "Update DCMTK"
+    body: "Take the latest DCMTK build containing the fix, then check stored image records for signs of tampering."
+  - title: "Lock the API port off the outside network"
+    body: "Make sure the Mirth Connect API port is not exposed to the Internet, and put the system behind a firewall, separated from the office network."
+  - title: "Set password rules"
+    body: "Set minimum length and complexity requirements for passwords in the configuration file, and replace the default keystore password with a random value."
 ```
 
 ```callout
 tone: red
-title: "Đừng để hệ thống y tế lộ ra Internet"
+title: "Do not leave medical systems exposed to the Internet"
 body: |
-  Lỗi Mirth Connect chỉ nguy hiểm khi cổng giao diện lập trình mở ra mạng và mật khẩu mặc định chưa đổi. CISA nhắc lại khuyến cáo quen thuộc: hệ thống điều khiển và y tế không nên truy cập được từ Internet, mà phải nằm sau tường lửa và chỉ mở qua mạng riêng khi thật sự cần.
+  The Mirth Connect flaw is only dangerous when the API port is open to the network and the default password has not been changed. CISA repeats its familiar advice: control and medical systems should not be reachable from the Internet, but should sit behind a firewall and open only over a private network when truly needed.
 ```
 
-Hai lỗi này do Jeroen van der Ham-de Vos và Gus Verbeek báo cáo cho CISA, còn hai lỗi DCMTK do Abhinav Agarwal báo cáo. Cả năm hồ sơ CVE đều đã công bố trong cơ sở dữ liệu quốc gia về lỗ hổng vào ngày 1 tháng 12. Bệnh viện dùng Mirth Connect hoặc DCMTK nên kiểm tra phiên bản đang chạy và lên lịch vá ngay, thay vì chờ tới đợt bảo trì thường kỳ tiếp theo.
+Two of the flaws were reported to CISA by Jeroen van der Ham-de Vos and Gus Verbeek, and the two DCMTK flaws were reported by Abhinav Agarwal. All five CVE records were published in the national vulnerability database on 1 December. Hospitals using Mirth Connect or DCMTK should check the version they run and schedule the patch now, rather than waiting for the next regular maintenance window.

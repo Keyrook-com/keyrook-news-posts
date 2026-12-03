@@ -1,18 +1,18 @@
 ---
 title: "Joomla fixes a critical file-cache flaw that can lead to remote code execution — update to 5.4.12 or 6.2.2"
-summary: "Joomla phát hành 5.4.12 và 6.2.2 ngày 1 tháng 12 để vá lỗi chèn đối tượng PHP trong bộ nhớ đệm tập tin, được chấm 9.4. Các trang dùng bộ nhớ đệm dạng tập tin nên cập nhật ngay."
+summary: "Joomla released 5.4.12 and 6.2.2 on 1 December to patch a PHP object injection flaw in the file cache, scored 9.4. Sites using file-based caching should update now."
 date: 2026-12-03T03:00:00Z
-updated: 2026-12-03T06:49:00Z
+updated: "2026-12-03T07:23:26Z"
 section: patch-notes
 tags: [joomla, cms, php, remote-code-execution]
 layout: feature
 accent: red
-kicker: "Vá ngay"
+kicker: "Patch now"
 points:
-  - "Joomla 5.4.12 và 6.2.2 vá một lỗi chèn đối tượng PHP trong bộ nhớ đệm tập tin, được chấm 9.4."
-  - "Lỗi ảnh hưởng mọi phiên bản từ 1.5.0 tới 5.4.11 và từ 6.0.0 tới 6.2.1 dùng bộ nhớ đệm dạng tập tin."
-  - "Chưa ghi nhận khai thác ngoài thực tế, nhưng bản vá đã công khai nên quản trị viên không nên chần chừ."
-  - "Trang chưa cập nhật được có thể chuyển sang một bộ nhớ đệm khác thay vì dạng tập tin."
+  - "Joomla 5.4.12 and 6.2.2 patch a PHP object injection flaw in the file cache, scored 9.4."
+  - "The flaw affects all versions from 1.5.0 to 5.4.11 and from 6.0.0 to 6.2.1 using file-based caching."
+  - "No exploitation in the wild has been recorded, but the patch is public, so administrators should not wait."
+  - "Sites that cannot update yet can switch to a different cache instead of the file cache."
 cves:
   - id: CVE-2026-133347
     affects: "Joomla"
@@ -22,7 +22,7 @@ affects:
     logo: "joomla"
 image:
   file: "joomla-logo.png"
-  alt: "Logo của Joomla"
+  alt: "The Joomla logo"
   caption: "Image: Joomla"
 sources:
   - url: https://developer.joomla.org/security-centre/1158-20261201-core-php-object-injection-through-file-cache-guard-handling.html
@@ -34,61 +34,61 @@ sources:
 related: [security]
 ---
 
-Joomla đã phát hành hai bản vá bảo mật 5.4.12 và 6.2.2 vào ngày 1 tháng 12 năm 2026, sửa một lỗi duy nhất nhưng được nhóm bảo mật của dự án xếp hạng ảnh hưởng nghiêm trọng. Lỗi nằm trong cách Joomla đọc lại dữ liệu đã lưu trong bộ nhớ đệm dạng tập tin, và trong trường hợp xấu nhất kẻ tấn công có thể dùng nó để chạy mã trên máy chủ. Bản sửa chỉ mất sáu ngày kể từ khi lỗi được báo cáo, và cách cập nhật là bản nâng cấp thông thường qua bảng quản trị.
+Joomla released two security patches, 5.4.12 and 6.2.2, on 1 December 2026, fixing a single flaw that the project's security team rated as high impact. The flaw sits in how Joomla reads back data stored in the file cache, and in the worst case an attacker could use it to run code on the server. The fix took just six days from the report, and updating is the usual upgrade through the admin panel.
 
 ```stats
 wide: true
 items:
   - value: "9.4"
-    label: "Điểm CVSS 4.0"
+    label: "CVSS 4.0 score"
     tone: red
   - value: "1"
-    label: "Lỗi được vá"
+    label: "Flaw patched"
     tone: blue
   - value: "2"
-    label: "Bản phát hành sửa lỗi"
+    label: "Releases fixing it"
     tone: green
-  - value: "6 ngày"
-    label: "Từ lúc báo cáo tới lúc vá"
+  - value: "6 days"
+    label: "From report to fix"
     tone: yellow
 ```
 
-## Lỗi nằm ở đâu
+## Where the flaw sits
 
-Joomla có thể lưu các trang và dữ liệu đã xử lý vào tập tin trong bộ nhớ đệm để lần sau khỏi tính lại. Mỗi tập tin đệm bắt đầu bằng một dòng bảo vệ ngắn, để trình duyệt không thể mở trực tiếp và đọc nội dung bên trong. Khi Joomla đọc tập tin đệm trở lại, nó phải gỡ đúng dòng bảo vệ ở đầu tập tin rồi mới dùng phần còn lại.
+Joomla can store processed pages and data in cache files so it does not have to compute them again next time. Each cache file starts with a short guard line, so a browser cannot open it directly and read the contents inside. When Joomla reads a cache file back, it has to strip exactly the guard line at the start of the file before using the rest.
 
-Bản vá lần này sửa đúng chỗ đó: trước đây Joomla gỡ mọi bản sao của dòng bảo vệ xuất hiện ở bất cứ đâu trong nội dung đã lưu, thay vì chỉ gỡ bản sao ở đầu tập tin. Kẻ tấn công nào đưa được đoạn dữ liệu đã sắp đặt vào bộ nhớ đệm có thể lợi dụng việc này để Joomla tái tạo những đối tượng PHP mà nó không bao giờ nên tạo ra. Dạng lỗi này gọi là chèn đối tượng PHP, và nó có thể kết thúc bằng việc thực thi mã từ xa trên máy chủ.
+This patch fixes exactly that spot: previously, Joomla stripped every copy of the guard line appearing anywhere in the stored content, instead of only the copy at the start of the file. An attacker who could get crafted data into the cache could exploit this to make Joomla recreate PHP objects it should never create. This kind of flaw is called PHP object injection, and it can end in remote code execution on the server.
 
-Lỗi được định danh CVE-2026-133347, thuộc nhóm lỗi giải mã dữ liệu không đáng tin, với điểm CVSS 4.0 là 9.4. Điểm cao phản ánh mức tác động lớn, nhưng cần một điều kiện quan trọng: kẻ tấn công phải có quyền đủ cao để đưa dữ liệu đã sắp đặt vào bộ nhớ đệm. Vì vậy đây không phải lỗi mà bất cứ khách truy cập nào cũng chạm tới được, song với các trang cho phép người dùng gửi nội dung lên, rủi ro là có thật.
+The flaw is tracked as CVE-2026-133347, in the group of flaws involving decoding untrusted data, with a CVSS 4.0 score of 9.4. The high score reflects the large impact, but one important condition applies: an attacker must have enough privilege to get crafted data into the cache. So this is not a flaw any visitor can reach, but for sites that let users submit content, the risk is real.
 
-## Ai bị ảnh hưởng
+## Who is affected
 
-Mọi phiên bản Joomla từ 1.5.0 tới 5.4.11 và từ 6.0.0 tới 6.2.1 đều nằm trong diện ảnh hưởng, nhưng chỉ khi trang bật bộ nhớ đệm dạng tập tin. Các trang dùng bộ nhớ đệm khác, chẳng hạn APCu, Memcached hay Redis, không dính lỗi này. Các nhánh đã hết hỗ trợ như 3.x và 4.x cũng vẫn còn lỗi và sẽ không có bản vá — cách duy nhất là chuyển lên phiên bản được hỗ trợ.
+All Joomla versions from 1.5.0 to 5.4.11 and from 6.0.0 to 6.2.1 are affected, but only when the site uses file-based caching. Sites using other caches, such as APCu, Memcached or Redis, are not hit by this flaw. Unsupported branches such as 3.x and 4.x still carry the flaw and will get no patch — the only way is to move to a supported version.
 
-Nhóm bảo mật Joomla đánh giá tác động là nghiêm trọng, mức độ nghiêm trọng tổng thể ở mức vừa, và khả năng xảy ra cũng ở mức vừa. Tính tới ngày 1 tháng 12, Joomla chưa ghi nhận vụ khai thác nào ngoài thực tế, và lỗi này chưa có tên trong danh sách lỗ hổng đang bị khai thác của CISA.
+Joomla's security team rates the impact as severe, the overall severity as moderate, and the likelihood as moderate. As of 1 December, Joomla had recorded no exploitation in the wild, and the flaw is not on CISA's list of actively exploited vulnerabilities.
 
-## Cách cập nhật
+## How to update
 
 ```steps
-title: "Cập nhật Joomla"
+title: "Update Joomla"
 items:
-  - title: "Sao lưu trước khi cập nhật"
-    body: "Sao lưu tập tin và cơ sở dữ liệu của trang, để có thể quay lại nếu bản cập nhật gặp sự cố."
-  - title: "Cài bản vá"
-    body: "Vào System, chọn Update, rồi chọn Joomla trong bảng quản trị và bấm Update để cài 5.4.12 hoặc 6.2.2 tùy theo nhánh đang dùng."
-  - title: "Xóa bộ nhớ đệm"
-    body: "Sau khi cập nhật, vào System rồi Clear Cache để xóa các tập tin đệm cũ có thể còn chứa dữ liệu đã sắp đặt."
-  - title: "Kiểm tra phiên bản"
-    body: "Vào System rồi System Information để xác nhận trang đang chạy 5.4.12 hoặc 6.2.2."
+  - title: "Back up before updating"
+    body: "Back up the site's files and database, so you can roll back if the update hits a problem."
+  - title: "Install the patch"
+    body: "In the admin panel, go to System, choose Update, then Joomla, and click Update to install 5.4.12 or 6.2.2 depending on the branch in use."
+  - title: "Clear the cache"
+    body: "After updating, go to System, then Clear Cache, to delete old cache files that may still hold crafted data."
+  - title: "Check the version"
+    body: "Go to System, then System Information, to confirm the site is running 5.4.12 or 6.2.2."
 ```
 
-Trang nào chưa cập nhật được ngay có thể dùng cách tạm thời trong khuyến cáo của Joomla: vào System, chọn Global Configuration, rồi trong mục System của phần Cache, đổi Cache Handler sang một lựa chọn khác thay vì File, sau đó lưu và xóa bộ nhớ đệm. Cách này loại bỏ đường tấn công, nhưng không thay thế bản vá.
+Sites that cannot update right away can use the temporary workaround in Joomla's advisory: in the admin panel, go to System, choose Global Configuration, then in the System section of the Cache settings, change the Cache Handler to an option other than File, then save and clear the cache. This removes the attack path, but it does not replace the patch.
 
 ```callout
 tone: yellow
-title: "Trang chạy Joomla 5.4 nên lên kế hoạch chuyển sang Joomla 6"
+title: "Sites on Joomla 5.4 should plan the move to Joomla 6"
 body: |
-  Joomla 5.4 chỉ còn nhận bản vá bảo mật tới ngày 12 tháng 10 năm 2027. Bản 5.4.12 giúp trang an toàn ngay lúc này mà không cần đổi nhánh, nhưng quản trị viên nên lên lịch chuyển sang Joomla 6 trong năm tới.
+  Joomla 5.4 only gets security patches until 12 October 2027. Version 5.4.12 keeps a site safe right now without a branch change, but administrators should schedule the move to Joomla 6 in the coming year.
 ```
 
-Lỗi do Nicolas Markitanis báo cáo ngày 25 tháng 11, và Joomla công bố bản vá cùng hồ sơ CVE chỉ sáu ngày sau đó. Tốc độ đó là tốt, nhưng cũng có nghĩa chi tiết kỹ thuật của lỗi đã công khai — trang nào còn chạy phiên bản cũ với bộ nhớ đệm dạng tập tin nên cập nhật trong đợt bảo trì gần nhất.
+Nicolas Markitanis reported the flaw on 25 November, and Joomla published the patch and the CVE record just six days later. That speed is good, but it also means the technical details of the flaw are now public — sites still running an old version with file-based caching should update in their next maintenance window.
