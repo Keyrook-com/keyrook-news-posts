@@ -100,7 +100,7 @@ items:
 
 Beyond those, the batch reaches across retail, advertising and healthcare. The Zillow entry describes mobile advertising identifiers and hashed email addresses tied to users of a home shopping app, from 2019 and 2021. The Criteo entry describes cross-device identity graph feeds dated 20 September to 13 October 2026. On the retail side, the group claims 1,195,216 shopper search queries from American Eagle, tracked shopper records for more than 10,000 Williams-Sonoma shoppers, and loyalty records for 1,033,984 Home Box customers. National Instruments is listed with 2,938,326 customer email addresses and 183 million invoice and booking line items.
 
-Kroger and American Eagle Outfitters were named in the same batch; each has its own post ([Kroger](/news/kroger-ransomware-claim-n0n-customer-data/), [American Eagle](/news/american-eagle-outfitters-n0n-ransomware-claim/)).
+Kroger and American Eagle Outfitters were named in the same batch; each has its own post ([Kroger](https://keyrook.com/news/kroger-ransomware-claim-n0n-customer-data/), [American Eagle](https://keyrook.com/news/american-eagle-outfitters-n0n-ransomware-claim/)).
 
 ## One source behind many names?
 
