@@ -1,7 +1,8 @@
 ---
-title: "LimeSurvey: khóa đặt lại mật khẩu hết hạn vẫn chiếm được tài khoản, chưa có bản vá"
+title: "LimeSurvey: expired password reset keys still allow account takeover — no patch yet"
 summary: "Hai lỗ hổng LimeSurvey công bố ngày 2 tháng 12: khóa đặt lại mật khẩu hết hạn vẫn dùng được để chiếm tài khoản mà không cần đăng nhập, và lỗi rò rỉ dữ liệu người tham gia khảo sát. Chỉ lỗi thứ hai đã có bản vá."
 date: 2026-12-03T05:55:00Z
+updated: 2026-12-03T06:49:00Z
 section: patch-notes
 tags: [limesurvey, vulnerabilities, patch]
 layout: feature

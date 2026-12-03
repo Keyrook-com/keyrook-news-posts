@@ -1,7 +1,8 @@
 ---
-title: "Mastodon 5.0 đổi giao diện, chặn trình thu thập AI theo mặc định"
+title: "Mastodon 5.0 redesigns the interface and blocks AI crawlers by default"
 summary: "Mastodon 5.0 ra mắt ngày 2/12/2026 nhân 10 năm thành lập: khung soạn bài mới, tên gọi dễ hiểu hơn và robots.txt mặc định chặn các trình thu thập AI lớn."
 date: 2026-12-03T03:10:00Z
+updated: 2026-12-03T06:49:00Z
 section: tech
 tags: [mastodon, social-media, fediverse, privacy]
 layout: feature

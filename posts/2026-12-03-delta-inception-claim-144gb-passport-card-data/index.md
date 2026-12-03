@@ -1,7 +1,8 @@
 ---
-title: "Inception nêu tên Delta, Hilton, Vail Resorts, Texas Roadhouse và Roche, dọa tung dữ liệu trong 48 giờ"
+title: "Inception names Delta, Hilton, Vail Resorts, Texas Roadhouse and Roche, threatens data leak in 48 hours"
 summary: "Đêm 2/12, nhóm tống tiền Inception nêu tên Delta cùng bốn hãng lớn khác và hẹn tung dữ liệu vào 4/12. Riêng Delta bị rao 144GB, gồm 138.594 số hộ chiếu và 1,16 triệu mã SkyMiles."
 date: "2026-12-03T03:05:00Z"
+updated: 2026-12-03T06:49:00Z
 section: "breach-watch"
 tags: [delta-air-lines, inception, data-breach, ransomware, skymiles, passports, hilton, roche]
 layout: "feature"

@@ -1,7 +1,8 @@
 ---
-title: "CISA cảnh báo bệnh viện: lỗi 9.8 trong Mirth Connect và lỗi 9.1 trong bộ công cụ ảnh y khoa DCMTK"
+title: "CISA warns hospitals: a 9.8 flaw in Mirth Connect and a 9.1 flaw in medical imaging toolkit DCMTK"
 summary: "CISA công bố hai khuyến cáo y tế ngày 1 tháng 12 với năm lỗ hổng, trong đó có lỗi mật khẩu mặc định 9.8 trong Mirth Connect và lỗi thiếu kiểm tra quyền 9.1 trong DCMTK. Bệnh viện nên vá và khóa cổng API ngay."
 date: 2026-12-03T03:00:00Z
+updated: 2026-12-03T06:49:00Z
 section: patch-notes
 tags: [cisa, mirth-connect, healthcare, dicom]
 layout: feature

@@ -2,6 +2,7 @@
 title: "CellGemma predicts how cancer cells react to drugs before they reach the lab"
 summary: "Google DeepMind introduced CellGemma on 1 December: an open model trained on 564 million cell states that predicts how human cells respond to drugs, cytokines and CRISPR edits."
 date: 2026-12-03T00:05:00Z
+updated: 2026-12-03T06:49:00Z
 section: tech
 tags: [deepmind, gemma, ai-research, cancer-research, open-source]
 layout: feature
@@ -60,7 +61,6 @@ columns: 2
 wide: true
 items:
   - title: "Chemical medicines"
-    icon: flask
     tone: blue
     body: "Small-molecule drugs and how a cell reacts to each one."
   - title: "Immune signals"
@@ -68,11 +68,9 @@ items:
     tone: green
     body: "Cytokines, the proteins immune cells use to talk to each other."
   - title: "CRISPR edits"
-    icon: dna
     tone: blue
     body: "Genetic perturbations, including combinations of several genes at once."
   - title: "Real-world treatments"
-    icon: hospital
     tone: green
     body: "Responses drawn from patient tumour datasets."
 ```
