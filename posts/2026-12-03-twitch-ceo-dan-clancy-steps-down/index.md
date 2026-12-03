@@ -1,8 +1,8 @@
 ---
 title: "Dan Clancy steps down as Twitch CEO after nearly four years"
-summary: "Dan Clancy thông báo rời ghế CEO Twitch ngày 2/12/2026 sau gần 4 năm, ở lại tới khi có người kế nhiệm và dự định dành nhiều thời gian stream hơn."
+summary: "Dan Clancy announced on 2 December 2026 that he is stepping down as Twitch CEO after nearly four years, staying on until a successor starts and planning to spend more time streaming."
 date: 2026-12-03T03:10:00Z
-updated: 2026-12-03T06:49:00Z
+updated: "2026-12-03T07:23:26Z"
 section: tech
 tags: [twitch, streaming, amazon]
 layout: standard
@@ -10,10 +10,10 @@ accent: blue
 kicker: "Leadership"
 toc: true
 points:
-  - "Dan Clancy thông báo rời ghế CEO Twitch ngày 2 tháng 12, sau gần bốn năm giữ vị trí này."
-  - "Ông ở lại điều hành tới khi người kế nhiệm nhận việc, rồi hỗ trợ bàn giao."
-  - "Chưa có tên người kế nhiệm, cũng chưa có ngày bàn giao cụ thể."
-  - "Clancy nói muốn dành thời gian cho gia đình, du lịch và tự mình stream nhiều hơn."
+  - "Dan Clancy announced on 2 December that he is stepping down as Twitch CEO, after nearly four years in the role."
+  - "He stays on until his successor starts, then helps with the handover."
+  - "No successor has been named, and no handover date has been set."
+  - "Clancy says he wants more time for family, travel and streaming himself."
 affects:
   - { name: Twitch, logo: twitch }
 image:
@@ -29,47 +29,47 @@ sources:
     publisher: "TheWrap"
 ---
 
-Dan Clancy sẽ rời ghế giám đốc điều hành Twitch. Ông thông báo quyết định này ngày 2 tháng 12 trong một bài viết trên blog của Twitch, tựa đề "Thank you, Twitch", sau bảy năm gắn bó với nền tảng phát trực tiếp thuộc sở hữu của Amazon, trong đó gần bốn năm giữ vị trí cao nhất.
+Dan Clancy is stepping down as chief executive of Twitch. He announced the decision on 2 December in a post on the Twitch blog titled "Thank you, Twitch", after seven years with the Amazon-owned live-streaming platform, nearly four of them in the top job.
 
-Clancy viết rằng vai trò này là công việc có ý nghĩa nhất trong sự nghiệp của ông, và ông cảm thấy Twitch nay đã ở một vị thế rất khác so với lúc ông nhận việc. Ông nói đã suy nghĩ nhiều về cách mình muốn dùng thời gian trong giai đoạn này của cuộc đời, và muốn có thời gian tìm hiểu những vấn đề ông quan tâm sâu sắc, nhất là vai trò của công nghệ trong xã hội và cách con người kết nối với nhau.
+Clancy wrote that the role was the most meaningful job of his career, and that Twitch is now in a very different place from when he took over. He said he had thought a lot about how he wants to spend his time at this stage of his life, and wants time to explore the issues he cares deeply about, above all the role of technology in society and how people connect with each other.
 
-## Chưa có người kế nhiệm, chưa có ngày bàn giao
+## No successor yet, no handover date
 
-Không có gì thay đổi ngay lập tức với người xem và streamer. Clancy vẫn giữ ghế CEO cho tới khi người kế nhiệm nhận việc, sau đó ông ở lại hỗ trợ bàn giao. Bài viết không nêu tên ứng viên nào, cũng không đưa ra mốc thời gian cho việc chuyển giao.
+Nothing changes right away for viewers and streamers. Clancy stays as CEO until his successor starts, then remains to help with the handover. The post names no candidates and gives no date for the transition.
 
 ```timeline
-title: "Bốn năm của Clancy ở Twitch"
+title: "Clancy's four years at Twitch"
 items:
   - date: "2019"
-    title: "Gia nhập Twitch"
-    body: "Clancy vào làm tại Twitch, sau đó giữ chức chủ tịch Twitch Interactive."
-  - date: "Tháng 3/2023"
-    title: "Lên làm CEO"
-    body: "Ông kế nhiệm nhà đồng sáng lập Emmett Shear ở vị trí giám đốc điều hành."
-  - date: "Tháng 11/2026"
-    title: "Phát biểu tại TwitchCon"
-    body: "Clancy đọc bài phát biểu khai mạc TwitchCon 2026 tại San Diego."
-  - date: "2/12/2026"
-    title: "Thông báo rời ghế"
-    body: "Ông đăng bài viết 'Thank you, Twitch' và nói sẽ ở lại tới khi có người kế nhiệm."
+    title: "Joined Twitch"
+    body: "Clancy joined Twitch, later becoming president of Twitch Interactive."
+  - date: "March 2023"
+    title: "Became CEO"
+    body: "He succeeded co-founder Emmett Shear as chief executive."
+  - date: "November 2026"
+    title: "Spoke at TwitchCon"
+    body: "Clancy gave the opening keynote at TwitchCon 2026 in San Diego."
+  - date: "2 December 2026"
+    title: "Announced his departure"
+    body: "He published the post 'Thank you, Twitch' and said he would stay until a successor is in place."
 ```
 
-Clancy là một CEO khác thường với cộng đồng Twitch: ông thường xuyên tự stream nhạc và ghé vào phòng chat của các streamer khác. Ông nói sẽ không rời cộng đồng này, và điều ông mong chờ là có thêm thời gian để tự mình stream, trải nghiệm Twitch từ phía người sáng tạo nội dung.
+Clancy is an unusual CEO for the Twitch community: he regularly streams music himself and drops into other streamers' chats. He said he is not leaving this community, and what he looks forward to is more time streaming himself and experiencing Twitch from the creator side.
 
-Clancy khẳng định ông sẽ không rời khỏi cộng đồng Twitch, và sẽ tiếp tục xuất hiện với tư cách streamer.
+Clancy said he will not leave the Twitch community, and will keep showing up as a streamer.
 
-## Điều này có nghĩa gì với người xem
+## What this means for viewers
 
-Với người dùng thường, thông báo này chưa đổi gì trong ngày hôm nay: ứng dụng, kênh theo dõi và đăng ký vẫn hoạt động như cũ. Điều đáng theo dõi là ai sẽ là người kế nhiệm, vì người đó sẽ định hướng Twitch trong giai đoạn tiếp theo, từ chính sách với streamer tới cách nền tảng cạnh tranh với YouTube và các đối thủ phát trực tiếp khác.
+For ordinary users, the announcement changes nothing today: the app, followed channels and subscriptions all work as before. What matters is who the successor will be, since that person will set Twitch's direction in the next phase, from streamer policy to how the platform competes with YouTube and other live-streaming rivals.
 
 ```stats
 items:
-  - value: "7 năm"
-    label: "Clancy gắn bó với Twitch"
-  - value: "Gần 4 năm"
-    label: "Giữ ghế CEO"
+  - value: "7 years"
+    label: "Clancy's time at Twitch"
+  - value: "Nearly 4 years"
+    label: "As CEO"
   - value: "0"
-    label: "Người kế nhiệm đã nêu tên"
+    label: "Successors named so far"
 ```
 
-Clancy kết thúc bài viết bằng lời cảm ơn cộng đồng, và nói vai trò này đã thay đổi cuộc đời ông. Ông vẫn lạc quan về tương lai của Twitch, và tin tưởng đội ngũ sẽ tiếp tục cải thiện nền tảng cho tất cả mọi người.
+Clancy ended the post by thanking the community, and said the role had changed his life. He remains optimistic about Twitch's future, and trusts the team to keep improving the platform for everyone.
