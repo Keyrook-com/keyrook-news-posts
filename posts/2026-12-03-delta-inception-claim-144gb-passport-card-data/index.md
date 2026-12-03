@@ -1,19 +1,19 @@
 ---
 title: "Inception names Delta, Hilton, Vail Resorts, Texas Roadhouse and Roche, threatens data leak in 48 hours"
-summary: "Đêm 2/12, nhóm tống tiền Inception nêu tên Delta cùng bốn hãng lớn khác và hẹn tung dữ liệu vào 4/12. Riêng Delta bị rao 144GB, gồm 138.594 số hộ chiếu và 1,16 triệu mã SkyMiles."
+summary: "On 2 December, extortion group Inception named Delta and four other companies and set a 4 December deadline. Delta's share is listed as 144GB, including 138,594 passport numbers and 1.16 million SkyMiles codes."
 date: "2026-12-03T03:05:00Z"
-updated: 2026-12-03T06:49:00Z
+updated: "2026-12-03T07:23:26Z"
 section: "breach-watch"
 tags: [delta-air-lines, inception, data-breach, ransomware, skymiles, passports, hilton, roche]
 layout: "feature"
 accent: "red"
-kicker: "Tống tiền dữ liệu"
+kicker: "Data extortion"
 pointsTitle: "In short"
 points:
-  - "Inception nêu tên năm công ty lớn trong cùng một đêm 2/12 và hẹn tung dữ liệu vào 4/12 nếu các công ty không liên hệ trong 48 giờ."
-  - "Phần dữ liệu Delta bị rao gồm 144GB, trong đó có 138.594 số hộ chiếu, 982 số thẻ đầy đủ và 1,16 triệu mã SkyMiles."
-  - "Chưa công ty nào lên tiếng, và chưa có bằng chứng độc lập nào cho thấy dữ liệu thực sự bị lấy đi — mọi con số đều là lời của nhóm tấn công."
-  - "Các tập tin vẫn chưa bị tung lên: cả năm mục đang ở trạng thái cảnh báo, chưa phải rò rỉ."
+  - "Inception named five large companies on the same night of 2 December and set a 4 December deadline to publish the data if the companies do not make contact within 48 hours."
+  - "Delta's listed share is 144GB, including 138,594 passport numbers, 982 full card numbers and 1.16 million SkyMiles codes."
+  - "No company has commented, and there is no independent evidence that any data was actually taken — every figure is the attack group's own claim."
+  - "The files have not been published yet: all five listings are in warning status, not leaked."
 affects:
   - { name: "Delta Air Lines" }
   - { name: "Hilton Hotels & Resorts" }
@@ -22,7 +22,7 @@ affects:
   - { name: "F. Hoffmann-La Roche" }
 image:
   file: "delta-a350-la28.jpg"
-  alt: "Máy bay Airbus A350 của Delta mang màu sơn đặc biệt LA28 trên đường băng"
+  alt: "A Delta Airbus A350 in the special LA28 livery on the runway"
   caption: "Image: Delta Air Lines"
 sources:
   - url: "https://breachnews.com/breaches/delta-hilton-roche-inception-leak-site-claim/"
@@ -37,119 +37,119 @@ sources:
 related: ["security"]
 ---
 
-Đêm 2/12 theo giờ miền Đông nước Mỹ, nhóm tống tiền dữ liệu Inception đưa thêm năm cái tên lớn lên trang rao của mình: Delta Air Lines, Hilton Hotels & Resorts, Vail Resorts, Texas Roadhouse và hãng dược F. Hoffmann-La Roche. Nhóm hẹn các công ty liên hệ trong 48 giờ, nếu không dữ liệu "sẽ có sẵn để tải về". Hạn chót ghi trên trang là ngày 4/12.
+On the night of 2 December, US Eastern time, data extortion group Inception added five more big names to its leak site: Delta Air Lines, Hilton Hotels & Resorts, Vail Resorts, Texas Roadhouse and drugmaker F. Hoffmann-La Roche. The group gave the companies 48 hours to make contact, or the data "will be available to download". The deadline on the site is 4 December.
 
-Đây là đợt đăng tải lớn nhất của nhóm từ trước tới nay, theo trang BreachNews, nơi đã xem trực tiếp trang rao vào tối 2/12. Tính tới lúc đó, chưa công ty nào trong năm cái tên lên tiếng, và chưa có bằng chứng độc lập nào cho thấy dữ liệu thực sự bị lấy đi. Mọi con số dưới đây đều là lời của nhóm tấn công, chưa được xác minh.
+This is the group's biggest posting round so far, according to BreachNews, which viewed the leak site directly on the evening of 2 December. As of then, none of the five companies had commented, and there was no independent evidence that any data had actually been taken. Every figure below is the attack group's own claim, unverified.
 
 ```stats
 wide: true
-caption: "Số liệu do nhóm Inception tự rao trên trang của mình, chưa được xác minh"
+caption: "Figures the Inception group listed itself on its site, unverified"
 items:
   - value: "144GB"
-    label: "Dữ liệu Delta bị rao"
-    note: "108.964 tập tin"
+    label: "Delta data"
+    note: "108,964 files"
     tone: red
-  - value: "138.594"
-    label: "Số hộ chiếu bị rao"
-    note: "Trong phần dữ liệu Delta"
+  - value: "138,594"
+    label: "Passports"
+    note: "In the Delta data"
     tone: red
-  - value: "1,16 triệu"
-    label: "Mã SkyMiles bị rao"
+  - value: "1.16 million"
+    label: "SkyMiles codes"
     tone: yellow
   - value: "5"
-    label: "Công ty bị nêu tên"
-    note: "Trong cùng một đêm"
+    label: "Companies named"
+    note: "In a single night"
     tone: blue
-  - value: "4/12"
-    label: "Hạn chót nhóm đưa ra"
+  - value: "4 Dec"
+    label: "Deadline given"
     tone: neutral
 ```
 
-## Delta: hộ chiếu, thẻ và mã đặt chỗ
+## Delta: passports, cards and booking codes
 
-Phần dữ liệu Delta bị rao là nặng nhất về rủi ro cá nhân. Theo mô tả trên trang rao, gói 144GB gồm khoảng 433.000 địa chỉ email, tên và số điện thoại của khách hàng; 138.594 số hộ chiếu, trong đó 80.745 số gắn với hồ sơ danh tính đầy đủ; 982 số thẻ thanh toán đầy đủ; và 109.793 mã thẻ quà tặng hoặc tín dụng điện tử eCredit.
+Delta's listed share carries the heaviest personal risk. According to the leak-site description, the 144GB package includes about 433,000 customer email addresses, names and phone numbers; 138,594 passport numbers, of which 80,745 are tied to full identity profiles; 982 full payment card numbers; and 109,793 gift card or eCredit codes.
 
-Cùng với đó là khoảng 1,16 triệu mã tài khoản SkyMiles và gần 395.000 mã đặt chỗ, cùng khoảng 95.000 mục mà nhóm mô tả là thông tin hỗ trợ y tế hoặc cá nhân nhạy cảm. Phía nội bộ, nhóm nói có 53.712 hồ sơ nhân viên kèm số điện thoại và email, cùng khoảng 127.000 tài liệu nội bộ, trong đó có bảng lương, quy trình quản lý kho mật khẩu và 10GB bản ghi lưu lượng mạng.
+Alongside those are about 1.16 million SkyMiles account codes and nearly 395,000 booking codes, plus about 95,000 items the group describes as medical support or sensitive personal information. On the internal side, the group claims 53,712 employee records with phone numbers and emails, and about 127,000 internal documents, including payroll tables, password vault management procedures and 10GB of network traffic logs.
 
-Số hộ chiếu là phần đáng lo nhất. Ghép với tên và ngày sinh, số hộ chiếu giúp kẻ lừa đảo đóng giả thuyết phục hơn, và khác với mật khẩu, hộ chiếu không thể đổi trong một sớm một chiều. Nhóm không nói đã lấy dữ liệu bằng cách nào, vào lúc nào, và cũng không nêu số tiền đòi.
+The passport numbers are the most worrying part. Combined with a name and date of birth, a passport number helps a scammer impersonate someone more convincingly, and unlike a password, a passport cannot be changed overnight. The group does not say how it obtained the data, or when, and it does not name a ransom amount.
 
-Một chi tiết đáng chú ý: cuối tháng 11, hãng nghiên cứu ReversingLabs công bố danh sách tên miền giả mạo mà họ gắn với chiến dịch của nhóm này, trong đó có một tên miền dùng tên Delta theo mẫu "pháp lý" mà nhóm hay dùng. Một tên miền giả chỉ cho thấy Delta từng nằm trong tầm ngắm, không chứng minh được hệ thống của hãng đã bị xâm nhập.
+One detail worth noting: in late November, research firm ReversingLabs published a list of lookalike domains it links to this group's campaign, including one using Delta's name in the "legal" pattern the group often uses. A lookalike domain only shows Delta was in the group's sights; it does not prove the company's systems were breached.
 
 ```chart
 type: hbar
-title: "Dữ liệu bị rao theo từng công ty"
+title: "Data claimed, by company"
 unit: GB
-source: "Trang rao của Inception, qua BreachNews"
+source: "Inception leak site, via BreachNews"
 labels: [Vail Resorts, Roche, Delta, Hilton, Texas Roadhouse]
 series:
-  - name: "GB bị rao"
+  - name: "GB claimed"
     values: [270, 169, 144, 101, 70]
 ```
 
-## Bốn cái tên còn lại
+## The other four names
 
-**Texas Roadhouse.** Nhóm nói đã lấy 70GB trên 5.132 tập tin và gọi đó là toàn bộ tài sản số của khách hàng của chuỗi nhà hàng. Con số gồm 57 triệu đơn hàng từ 2023 tới 2026 và 27,4 triệu hồ sơ khách hàng từ 2018 tới 2026, trong đó có 25,5 triệu địa chỉ email riêng biệt, 16,5 triệu số điện thoại và khoảng 66.000 địa chỉ nhà. Nhóm còn rao khoảng 18.300 mã thông báo thẻ, gồm hãng thẻ, bốn số cuối và mã xác thực, cùng 40GB tập tin OneDrive của công ty. Tính theo số khách hàng, đây là phần rao lớn nhất trong đợt này.
+**Texas Roadhouse.** The group says it took 70GB across 5,132 files and calls it the restaurant chain's entire customer digital estate. The figures include 57 million orders from 2023 to 2026 and 27.4 million customer records from 2018 to 2026, including 25.5 million distinct email addresses, 16.5 million phone numbers and about 66,000 home addresses. The group also lists about 18,300 card tokens, including card brand, last four digits and verification code, plus 40GB of company OneDrive files. By customer count, this is the largest share in this round.
 
-**Roche.** Hãng dược Thụy Sĩ bị rao 169GB trên 406.147 tập tin, với 3.061.816 người riêng biệt mà nhóm nói đã xác định được. Khoảng 2,89 triệu người trong số đó được mô tả là bệnh nhân, phần còn lại là chuyên gia y tế, nhân viên, người chăm sóc và đối tác. Trang rao không nói số hồ sơ này thuộc nước nào hay chương trình nào.
+**Roche.** The Swiss drugmaker is listed at 169GB across 406,147 files, with 3,061,816 distinct people the group says it identified. About 2.89 million of them are described as patients, the rest as healthcare professionals, employees, carers and partners. The listing does not say which country or programme these records belong to.
 
-**Vail Resorts.** Nhà điều hành khu trượt tuyết bị rao gói lớn nhất tính theo dung lượng: 270GB trên 154.595 tập tin. Nhóm nói trong đó có hơn 120.000 hồ sơ nhân viên kèm lương và bảng lương, hơn 329.000 địa chỉ email khách hàng, 1.798 email đặt lại mật khẩu, 69GB dữ liệu trích xuất từ hệ thống kinh doanh, cùng khoảng 24.700 trang wiki nội bộ và 7.100 phiếu công việc về bảo mật, nhân sự và giá cả.
+**Vail Resorts.** The ski resort operator has the largest package by size: 270GB across 154,595 files. The group says it includes more than 120,000 employee records with salaries and payroll tables, more than 329,000 customer email addresses, 1,798 password reset emails, 69GB of data pulled from business systems, and about 24,700 internal wiki pages and 7,100 work tickets covering security, staffing and pricing.
 
-**Hilton.** Nhóm rao khoảng 101GB trên 43.000 tập tin, chủ yếu là dữ liệu OneDrive của công ty: video đào tạo và sự kiện, bài thuyết trình, bảng tính tài chính và tài liệu bảo mật, kèm một bản trích xuất 120.000 dòng tài khoản khách hàng từ Salesforce. Riêng phần Hilton không rao hộ chiếu hay dữ liệu thanh toán của khách lưu trú.
+**Hilton.** The group lists about 101GB across 43,000 files, mostly company OneDrive data: training and event videos, presentations, finance spreadsheets and security documents, plus a 120,000-row extract of customer accounts from Salesforce. The Hilton share alone lists no guest passports or payment data.
 
-## Dữ liệu vẫn chưa bị tung lên
+## The data has not been published yet
 
-Điểm khác biệt quan trọng so với các vụ trước: cả năm mục mới đều đang ở trạng thái cảnh báo màu đỏ trên trang rao, chứ không phải đã rò rỉ. Nghĩa là theo lời nhóm, các tập tin vẫn chưa được công bố, và khác với các mục Costco hay Walmart trước đây, đợt này chưa kèm kho lưu trữ để tải về. Trang rao hiện liệt kê tổng cộng 19 công ty. Nhóm cũng không nói đã mã hóa hệ thống của bất kỳ công ty nào trong năm cái tên này — các mục chỉ mô tả hành vi lấy cắp dữ liệu.
+One important difference from earlier incidents: all five new listings are in red warning status on the leak site, not leaked. That means, on the group's own word, the files have not been published, and unlike the earlier Costco and Walmart listings, this round comes with no archive to download. The site currently lists 19 companies in total. The group also does not say it encrypted any of the five companies' systems — the listings describe only data theft.
 
-Trước đợt này, nhóm từng nêu tên AMD, PepsiCo và Cigna, rồi sau đó là GoDaddy, Walmart và Costco, trong đó Walmart và Costco nay đã bị đánh dấu là rò rỉ. Mattel vẫn đang ở trạng thái cảnh báo.
+Before this round, the group had named AMD, PepsiCo and Cigna, then GoDaddy, Walmart and Costco, of which Walmart and Costco are now marked as leaked. Mattel remains in warning status.
 
-## Nhóm Inception là ai
+## Who the Inception group is
 
-Ngày 23/11, bộ phận tình báo đe dọa của Okta cho biết một nhóm mà họ theo dõi với mã O-UNC-053, từng gắn với thương hiệu ShinyHunters, rất có khả năng đã chuyển các bài đăng tống tiền sang trang Inception mới. Nhóm này gọi điện cho nhân viên và giả làm bộ phận hỗ trợ kỹ thuật, lừa họ nhập thông tin đăng nhập và mã dùng một lần qua trang lừa đảo, rồi lấy dữ liệu từ các ứng dụng đám mây. Okta nói biện pháp phòng ngừa chính vẫn là xác thực chống lừa đảo, như khóa bảo mật và passkey. Inception đã công khai phủ nhận mọi liên hệ với ShinyHunters.
+On 23 November, Okta's threat intelligence team said a group it tracks as O-UNC-053, previously linked to the ShinyHunters brand, most likely moved its extortion posts to the new Inception site. The group calls employees and poses as IT support, tricking them into entering login details and one-time codes on a phishing page, then takes data from cloud applications. Okta says the main defence remains phishing-resistant authentication, such as security keys and passkeys. Inception has publicly denied any link to ShinyHunters.
 
-Chưa có bằng chứng công khai nào cho thấy cách thức trên đã được dùng với năm công ty trong đợt này. Chỉ các công ty mới xác nhận được dữ liệu của mình có bị truy cập hay không, và bằng cách nào.
+There is no public evidence that this method was used against the five companies in this round. Only the companies themselves can confirm whether their data was accessed, and how.
 
 ```timeline
-title: "Diễn biến của nhóm Inception"
+title: "How the Inception group developed"
 items:
   - date: "16 Nov 2026"
-    title: "Trang rao Inception xuất hiện"
-    body: "Okta ghi nhận trang rao mới mang tên Inception, với các mục tiêu từng bị nhóm O-UNC-053 nhắm tới."
+    title: "Inception leak site appears"
+    body: "Okta records a new leak site called Inception, with targets the O-UNC-053 group had previously aimed at."
   - date: "23 Nov 2026"
-    title: "Okta công bố mối liên hệ"
-    body: "Okta cho biết nhóm O-UNC-053 rất có khả năng đã chuyển các bài đăng tống tiền sang trang Inception."
-  - date: "Cuối tháng 11/2026"
-    title: "Tên miền giả mạo lộ diện"
-    body: "ReversingLabs công bố các tên miền giả mạo gắn với chiến dịch, trong đó có tên miền dùng tên Delta."
-  - date: "Tối 2 Dec 2026"
-    title: "Năm công ty mới xuất hiện"
-    body: "BreachNews xem trực tiếp trang rao lúc khoảng 18:55 giờ miền Đông và ghi lại năm mục mới."
+    title: "Okta publishes the link"
+    body: "Okta says the O-UNC-053 group most likely moved its extortion posts to the Inception site."
+  - date: "Late Nov 2026"
+    title: "Lookalike domains surface"
+    body: "ReversingLabs publishes lookalike domains tied to the campaign, including one using Delta's name."
+  - date: "Evening of 2 Dec 2026"
+    title: "Five new companies appear"
+    body: "BreachNews views the leak site directly at about 18:55 Eastern time and records the five new listings."
   - date: "4 Dec 2026"
-    title: "Hạn chót nhóm đưa ra"
+    title: "Deadline the group set"
     tone: red
-    body: "Nhóm hẹn các công ty liên hệ trong 48 giờ, nếu không dữ liệu sẽ có sẵn để tải về."
+    body: "The group gives the companies 48 hours to make contact, or the data will be available to download."
 ```
 
-## Khách hàng và nhân viên cần làm gì
+## What customers and employees should do
 
 ```callout
 tone: red
-title: "Đừng bấm vào đường link lạ nhắc tới vụ việc"
+title: "Do not click odd links that mention the incident"
 icon: warning
 body: |
-  Kẻ lừa đảo thường lợi dụng tin tức rò rỉ để gửi email, tin nhắn giả mạo về hoàn tiền, tài khoản bị khóa hay đặt chỗ gặp sự cố. Mở ứng dụng hoặc gõ địa chỉ trang của hãng thay vì bấm vào đường link trong những tin nhắn đó.
+  Scammers often exploit leak news to send fake emails and messages about refunds, locked accounts or booking problems. Open the company's app or type its web address instead of clicking a link in those messages.
 ```
 
 ```steps
-title: "Bốn việc nên làm ngay"
+title: "Four things to do now"
 items:
-  - title: "Đi thẳng tới trang chính thức"
-    body: "Mở ứng dụng của hãng hoặc gõ địa chỉ trang web của hãng, thay vì bấm vào đường link trong email, tin nhắn hay cuộc gọi nhắc tới vụ rò rỉ."
-  - title: "Bật xác minh hai bước"
-    body: "Bật cho tài khoản SkyMiles, Hilton Honors và Epic Pass, và đổi mật khẩu nếu mật khẩu đó từng dùng ở nơi khác."
-  - title: "Theo dõi sao kê thẻ"
-    body: "Kiểm tra các giao dịch lạ trên thẻ, kể cả khoản nhỏ, và báo ngân hàng ngay khi thấy giao dịch không nhận ra."
-  - title: "Cảnh giác với cuộc gọi hỗ trợ kỹ thuật"
-    body: "Nhân viên của năm công ty nên xem mọi cuộc gọi bất ngờ tự xưng là bộ phận hỗ trợ là đáng ngờ, và không bao giờ đọc mật khẩu hay mã dùng một lần qua điện thoại."
+  - title: "Go straight to the official site"
+    body: "Open the company's app or type its web address, instead of clicking a link in an email, message or call that mentions the leak."
+  - title: "Switch on two-step verification"
+    body: "Switch it on for SkyMiles, Hilton Honors and Epic Pass accounts, and change any password that was also used elsewhere."
+  - title: "Watch your card statements"
+    body: "Check for unfamiliar card transactions, even small ones, and tell your bank at once about any you do not recognise."
+  - title: "Be wary of IT support calls"
+    body: "Staff at the five companies should treat any unexpected call claiming to be IT support as suspicious, and never read out a password or one-time code over the phone."
 ```
 
-BreachNews cho biết sẽ cập nhật nếu bất kỳ công ty nào trong năm cái tên lên tiếng. Cho tới lúc đó, toàn bộ vụ việc vẫn chỉ là lời của nhóm tấn công — nghiêm trọng về quy mô bị rao, nhưng chưa được xác minh.
+BreachNews says it will update its report if any of the five companies comments. Until then, the whole incident remains the attack group's word alone — serious in the scale claimed, but unverified.
