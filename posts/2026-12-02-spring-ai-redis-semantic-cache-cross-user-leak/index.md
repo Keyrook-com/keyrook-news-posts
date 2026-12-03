@@ -2,13 +2,14 @@
 title: "Spring AI cache flaw can serve one user's answers to another"
 summary: "Spring disclosed a critical 9.1 flaw on 2 December 2026: a shared Redis semantic cache in Spring AI could hand one user's chatbot answers to another user. Version 2.0.3 fixes it; older lines get enterprise-only releases."
 date: 2026-12-02T09:03:00Z
+updated: "2026-12-03T07:13:26Z"
 section: patch-notes
 tags: [spring-ai, redis, chatbots, vulnerabilities]
 layout: standard
 accent: red
 kicker: "Critical flaw"
 points:
-  - "A shared semantic cache separated users only by the system prompt, not by who was asking."
+  - "A shared semantic cache separated users only by the model's instructions, not by who was asking."
   - "One user's cached answer could be served to another user — and an attacker could poison the cache."
   - "Upgrade to the fixed release for your line, and do not share one cache advisor across users until then."
 cves:
@@ -58,11 +59,11 @@ items:
 
 The flaw sits in `spring-ai-redis-semantic-cache`, the add-on that stores chatbot replies in Redis so a similar question can be answered from the cache instead of calling the model again. Apps wire it up through a `SemanticCacheAdvisor`, and when that advisor is shared by more than one end user, the isolation breaks down.
 
-Cached replies were separated only by a hash of the system prompt — the instruction that tells the chatbot how to behave. Nothing in the cache key said which user, session or tenant the reply belonged to, so every user of the app drew from a single shared pool. When one user asked a question and the answer — possibly containing that user's own data — was cached, another user asking a similar question could be served that same cached reply.
+Cached replies were separated only by a hash of the model's instructions — the text that tells the chatbot how to behave. Nothing in the cache key said which user, session or tenant the reply belonged to, so every user of the app drew from a single shared pool. When one user asked a question and the answer — possibly containing that user's own data — was cached, another user asking a similar question could be served that same cached reply.
 
 The same shared pool opens a second door. An attacker can prime a cache entry with content they control, and that content is then served to later users who ask similar questions. And the entries do not go away on their own: cached entries written through the advisor never expire, so a poisoned or leaking entry stays live until somebody clears it.
 
-Spring notes that this is a leftover gap from an earlier fix. CVE-2026-59308, scored 4.2, addressed isolation by system prompt only — it never added the user, session or tenant dimension that would have kept one person's answers away from another's.
+Spring notes that this is a leftover gap from an earlier fix. CVE-2026-59308, scored 4.2, addressed isolation by the model's instructions only — it never added the user, session or tenant dimension that would have kept one person's answers away from another's.
 
 ## Which versions are affected, and what fixes them
 

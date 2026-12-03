@@ -2,6 +2,7 @@
 title: "Amazon Ergo: a free open-weights frontier model built for coding agents"
 summary: "Amazon unveiled Ergo on 1 December 2026 at re:Invent: a 1.1T-parameter open-weights model that runs at 400+ tokens a second on Bedrock for $1 input and $3 output per million tokens."
 date: "2026-12-02T02:50:00Z"
+updated: "2026-12-03T07:13:26Z"
 section: tech
 tags: ["amazon", "aws", "ergo", "ai-models", "open-weights", "reinvent"]
 layout: feature
@@ -91,10 +92,9 @@ columns:
       - "Available now, including in Kiro"
   - title: "Ergo Turbo on Trainium3SR"
     tone: green
-    icon: bolt
     items:
       - "Up to 2,200 output tokens a second"
-      - "Trainium3 reads the prompt; a new SRAM chip writes the answer"
+      - "Trainium3 reads the input; a new SRAM chip writes the answer"
       - "Limited preview, with pricing still to be announced"
 ```
 
