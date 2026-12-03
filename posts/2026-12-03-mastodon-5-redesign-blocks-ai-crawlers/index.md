@@ -1,8 +1,8 @@
 ---
 title: "Mastodon 5.0 redesigns the interface and blocks AI crawlers by default"
-summary: "Mastodon 5.0 ra mắt ngày 2/12/2026 nhân 10 năm thành lập: khung soạn bài mới, tên gọi dễ hiểu hơn và robots.txt mặc định chặn các trình thu thập AI lớn."
+summary: "Mastodon 5.0 launched on 2 December 2026 for its 10th anniversary: a new compose window, friendlier names and a default robots.txt that blocks major AI crawlers."
 date: 2026-12-03T03:10:00Z
-updated: 2026-12-03T06:49:00Z
+updated: "2026-12-03T07:23:26Z"
 section: tech
 tags: [mastodon, social-media, fediverse, privacy]
 layout: feature
@@ -10,10 +10,10 @@ accent: green
 kicker: "Release"
 toc: true
 points:
-  - "Mastodon 5.0 ra mắt ngày 2 tháng 12, đúng mùa kỷ niệm 10 năm nền tảng."
-  - "Khung soạn bài thành cửa sổ bật lên, có thể thu nhỏ; tên gọi đổi sang từ quen thuộc như Like và Save Post."
-  - "File robots.txt mặc định nay chặn các trình thu thập AI lớn; quản trị viên vẫn tự chỉnh được."
-  - "Quản trị viên có trang sức khỏe máy chủ mới; người kiểm duyệt gom quy trình về một trang."
+  - "Mastodon 5.0 launched on 2 December, in the platform's 10th anniversary season."
+  - "The composer becomes a pop-up window that can be minimised; features get familiar names such as Like and Save Post."
+  - "The default robots.txt file now blocks major AI crawlers; admins can still customise it."
+  - "Admins get a new server health page; moderators get all workflows on a single page."
 affects:
   - { name: Mastodon, logo: mastodon }
 image:
@@ -26,15 +26,15 @@ sources:
     publisher: "Mastodon Blog"
 ---
 
-Mastodon vừa phát hành phiên bản 5.0, bản cập nhật lớn nhất của mạng xã hội phi tập trung này sau nhiều năm. Nhóm phát triển công bố bản mới ngày 2 tháng 12, đúng mùa kỷ niệm 10 năm Mastodon ra đời, sau sáu tháng làm việc bắt đầu từ một tuần nghiên cứu với cộng đồng hồi tháng 5.
+Mastodon has released version 5.0, the biggest update to the decentralised social network in years. The team announced the release on 2 December, in the season of Mastodon's 10th anniversary, after six months of work that began with a week of community research in May.
 
-Điểm nhấn lớn nhất nằm ở giao diện và ở một quyết định về quyền riêng tư: file robots.txt mặc định của mọi máy chủ Mastodon nay cấm các trình thu thập dữ liệu AI lớn lập chỉ mục nội dung. Người dùng không cần làm gì, còn quản trị viên vẫn có thể tự viết file robots.txt của riêng mình nếu muốn chính sách khác.
+The biggest changes are to the interface and to one privacy decision: the default robots.txt file on every Mastodon server now bars major AI crawlers from indexing content. Users need do nothing, and admins can still write their own robots.txt file if they want a different policy.
 
-## Người dùng thấy gì mới
+## What users will see
 
-Khung soạn bài là thay đổi dễ nhận ra nhất. Thay vì nằm cố định ở cột bên, khung soạn nay mở ra thành cửa sổ bật lên ở giữa màn hình, cho nhiều chỗ viết hơn, và có thể thu nhỏ lại để xem tiếp chuỗi bài đang trả lời, bài viết nháp vẫn nằm nguyên đó khi quay lại. Các tùy chọn về ai được xem bài, ngôn ngữ và trích dẫn nằm ngay trên thanh công cụ phía trên ô nhập liệu.
+The composer is the most visible change. Instead of sitting fixed in a side column, it now opens as a pop-up window in the middle of the screen, giving more room to write, and it can be minimised to keep reading the thread being replied to, with the draft still there on return. Options for who can see a post, its language and quotes sit on the toolbar directly above the text box.
 
-Mastodon cũng đổi tên nhiều tính năng sang từ ngữ quen thuộc hơn, để người mới không phải đoán nghĩa:
+Mastodon has also renamed several features with more familiar words, so newcomers do not have to guess what they mean:
 
 ```cards
 columns: 3
@@ -42,57 +42,57 @@ wide: true
 items:
   - title: "Like"
     tone: green
-    body: "Tên mới của Favourite: thích một bài viết, như cách gọi quen thuộc ở các mạng xã hội khác."
+    body: "The new name for Favourite: liking a post, as other social networks call it."
   - title: "Save Post"
     tone: blue
-    body: "Tên mới của Bookmark: lưu bài viết để đọc lại sau."
+    body: "The new name for Bookmark: saving a post to read again later."
   - title: "Custom Feeds"
     tone: yellow
-    body: "Tên mới của Lists: tự tạo nguồn cấp riêng và chuyển đổi ngay từ thanh bên."
+    body: "The new name for Lists: build your own feeds and switch between them from the sidebar."
   - title: "Messages"
     tone: blue
-    body: "Tên mới của Private mentions: tin nhắn riêng, hiển rõ người nhận ngay từ đầu."
+    body: "The new name for Private mentions: private messages, with the recipient shown clearly from the start."
   - title: "Explore"
     tone: green
-    body: "Tên cũ trở lại thay cho Trending: trang khám phá nội dung đang được chú ý."
+    body: "The old name returns in place of Trending: the page for discovering content that is getting attention."
   - title: "Hide from search"
     tone: yellow
-    body: "Tên mới của Quiet public: bài viết công khai nhưng ẩn khỏi kết quả tìm kiếm."
+    body: "The new name for Quiet public: a public post that stays out of search results."
 ```
 
-Giao diện còn có thêm 5 màu chủ đề, kết hợp với chế độ sáng, tối và tương phản cao thành tối đa 20 kiểu hiển thị. Phông chữ chính đổi từ Roboto sang Inter, dễ đọc hơn ở cỡ nhỏ và hỗ trợ nhiều ngôn ngữ hơn, còn bộ biểu tượng chuyển sang thư viện mã nguồn mở Phosphor.
+The interface also gains five theme colours, which combine with light, dark and high-contrast modes for up to 20 display styles. The main font changes from Roboto to Inter, which reads better at small sizes and supports more languages, and the icon set moves to the open-source Phosphor library.
 
-## Chặn trình thu thập AI theo mặc định
+## Blocking AI crawlers by default
 
-Đây là thay đổi gây bàn tán nhiều nhất. File robots.txt mặc định của Mastodon 5.0 cấm các trình thu thập AI lớn lập chỉ mục nội dung trên máy chủ. Đây là tín hiệu kỹ thuật gửi tới các công ty thu thập dữ liệu để huấn luyện mô hình, chứ không phải một bức tường chặn tuyệt đối: các trình thu thập tôn trọng robots.txt sẽ tuân theo, còn quản trị viên từng máy chủ có thể thay file này bằng chính sách của riêng mình.
+This is the most talked-about change. Mastodon 5.0's default robots.txt file bars major AI crawlers from indexing content on a server. It is a technical signal to companies that collect data to train models, not an absolute wall: crawlers that respect robots.txt will comply, and each server's admin can replace the file with a policy of their own.
 
-Với người dùng, ý nghĩa thực tế là bài viết công khai trên Mastodon mặc định không còn nằm trong tầm quét của các trình thu thập AI lớn, trừ khi máy chủ họ dùng tự đổi chính sách. Đây cũng là một phần trong lập trường lâu nay của Mastodon: nội dung của người dùng không phải nguyên liệu mặc định cho việc huấn luyện mô hình.
+For users, the practical effect is that public posts on Mastodon are by default no longer in the sights of major AI crawlers, unless the server they use changes the policy itself. It is also part of Mastodon's long-held position: users' content is not default raw material for training models.
 
-## Người kiểm duyệt và quản trị viên nhận gì
+## What moderators and admins get
 
 ```compare
 wide: true
 columns:
-  - title: "Người dùng thường"
+  - title: "Everyday users"
     tone: green
     items:
-      - "Khung soạn bài bật lên, thu nhỏ được"
-      - "Tên gọi quen thuộc: Like, Save Post, Messages"
-      - "Tự tạo Custom Feeds từ thanh bên"
-      - "Ẩn bài của chính mình khỏi trang chủ, ẩn số lượt tương tác"
-  - title: "Quản trị viên máy chủ"
+      - "Pop-up composer that can be minimised"
+      - "Familiar names: Like, Save Post, Messages"
+      - "Build Custom Feeds from the sidebar"
+      - "Hide your own posts from the home feed, hide interaction counts"
+  - title: "Server admins"
     tone: blue
     items:
-      - "Trang Server health kiểm tra cấu hình máy chủ"
-      - "Đặt biểu tượng ứng dụng riêng cho máy chủ"
-      - "Relay có chế độ opt-in và broadcast-only tiết kiệm dung lượng"
-      - "Tự chỉnh file robots.txt nếu muốn"
+      - "Server health page checks the server's configuration"
+      - "Set a custom app icon for the server"
+      - "Relays gain opt-in and broadcast-only modes that save bandwidth"
+      - "Customise the robots.txt file if wanted"
 ```
 
-Người kiểm duyệt có một trang duy nhất gom mọi quy trình xử lý, kèm giải thích rõ mỗi thao tác sẽ làm gì. Các mẫu phản hồi kiểm duyệt nay có thể gắn với từng loại thao tác cụ thể. Bước đầu của tính năng đồng bộ danh sách chặn và cho phép giữa các máy chủ cũng đã có mặt, nhưng còn sau cờ thử nghiệm, để quản trị viên dùng thử trước khi mở rộng cho tất cả ở bản sau.
+Moderators get a single page that gathers every workflow, with a clear explanation of what each action does. Moderation response templates can now be tied to specific action types. The first step of syncing block and allow lists between servers is also here, but still behind a feature flag, so admins can try it before it rolls out to everyone in a later release.
 
-Mastodon cũng sửa một vấn đề hiệu năng tồn tại đã lâu: khi nhiều tài khoản bị xóa cùng lúc, hệ thống từng gửi hàng trăm triệu thông báo xóa tới mọi máy chủ nó biết. Từ 5.0, máy chủ chỉ gửi thông báo tới những máy chủ thực sự biết tài khoản đó, nhờ yêu cầu các yêu cầu lấy dữ liệu tài khoản phải có chữ ký.
+Mastodon has also fixed a long-standing performance problem: when many accounts were deleted at once, the system used to send hundreds of millions of delete notices to every server it knew. From 5.0, a server only sends notices to servers that actually know the account, thanks to a requirement that account data requests carry a signature.
 
-## Người dùng cần làm gì
+## What users need to do
 
-Không cần làm gì ngay. Bản 5.0 tới tay người dùng khi quản trị viên máy chủ họ dùng nâng cấp, và giao diện mới áp dụng tự động. Nếu muốn biết máy chủ của mình đã lên 5.0 hay chưa, người dùng có thể hỏi quản trị viên hoặc xem phần giới thiệu của máy chủ. Những ai tự vận hành máy chủ Mastodon thì cần nâng cấp lên 5.0 để nhận các thay đổi này, và có thể tự quyết định chính sách robots.txt cho cộng đồng của mình.
+Nothing needs doing right away. Version 5.0 reaches users when the admin of the server they use upgrades, and the new interface applies automatically. To find out whether your server is on 5.0 yet, ask its admin or check the server's about page. Anyone running their own Mastodon server needs to upgrade to 5.0 to get these changes, and can decide the robots.txt policy for their own community.
