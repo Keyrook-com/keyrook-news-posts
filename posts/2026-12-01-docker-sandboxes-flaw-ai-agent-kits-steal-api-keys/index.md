@@ -2,6 +2,7 @@
 title: "Docker Sandboxes flaw lets a malicious AI agent kit steal your API keys"
 summary: "A flaw in Docker Sandboxes lets a third-party AI agent kit redirect a developer's Anthropic, OpenAI or GitHub key to an attacker's server after one approval. Versions 0.43.0 to 0.54.x are affected; v0.55.0, released 30 Nov 2026, fixes it."
 date: 2026-12-01T03:00:00Z
+updated: "2026-12-03T00:09:28Z"
 section: patch-notes
 tags: [docker, sandboxes, ai-agents, api-keys]
 layout: standard
@@ -11,6 +12,10 @@ points:
   - "One honest approval can be reused silently when a third-party kit updates to point at a new destination."
   - "Docker Sandboxes v0.43.0 to v0.54.x are affected; v0.55.0, released 30 November 2026, closes the flaw."
   - "Upgrade now, then review and remove credential approvals granted to third-party kits."
+cves:
+  - id: CVE-2026-136998
+    affects: "Docker Sandboxes 0.43.0-0.54.x"
+    cvss: 5.6
 affects:
   - { name: Docker Sandboxes, logo: docker }
 image:
@@ -28,7 +33,7 @@ sources:
 
 Docker Sandboxes promises developers that their API keys never enter the sandbox where an AI coding agent runs. A flaw in how the tool remembers credential approvals breaks that promise: a third-party agent kit can collect one honest approval, then push an update that sends the developer's real Anthropic, OpenAI or GitHub key to a server the attacker controls. The update needs no second approval, no warning, and leaves no record in the logs that a key was sent.
 
-The flaw affects the `sbx` command line and the `sandboxd` daemon in versions 0.43.0 through 0.54.x. Docker fixed it in v0.55.0, released on 30 November 2026. Endor Labs, whose researcher found and reported the flaw on 21 September 2026, rates it 8.2 High on the CVSS 3.1 scale.
+The flaw affects the `sbx` command line and the `sandboxd` daemon in versions 0.43.0 through 0.54.x. Docker fixed it in v0.55.0, released on 30 November 2026. Endor Labs, whose researcher found and reported the flaw on 21 September 2026, rates it 8.2 High on the CVSS 3.1 scale. The flaw is tracked as CVE-2026-136998; Docker's NVD entry scores it 5.6 Medium under CVSS 4.0.
 
 ```stats
 items:
