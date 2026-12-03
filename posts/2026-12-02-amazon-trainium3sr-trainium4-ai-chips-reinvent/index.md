@@ -2,6 +2,7 @@
 title: "Amazon's Trainium3SR pairs a memory chip with Trainium3 for 2,200 tokens a second"
 summary: "Amazon unveiled Trainium3SR at re:Invent on 1 December, pairing Trainium3 with an SRAM decode chip to reach 2,200 output tokens a second, and said Trainium4 will bring 10x the FP4 compute in late 2027."
 date: 2026-12-02T11:58:00Z
+updated: "2026-12-03T07:13:26Z"
 section: tech
 tags: [aws, amazon, ai-chips, trainium, reinvent]
 layout: feature
@@ -35,7 +36,7 @@ sources:
 
 Amazon's answer to the slowest part of talking to an AI model is a second chip that does almost nothing else. At its re:Invent conference in Las Vegas on 1 December, Amazon Web Services unveiled Trainium3SR, a system that pairs its Trainium3 accelerator with a new chip built from static random-access memory, or SRAM, to generate answers far faster than Trainium3 manages on its own.
 
-The bottleneck Trainium3SR attacks sits in the decode step. When a model answers a question, it first reads the prompt — the prefill step, which leans heavily on raw compute. Then it writes the reply one token at a time, and each of those steps means fetching the model's weights from memory again. Even the high-bandwidth memory on modern accelerators makes that trip slow, so token generation stalls while the chip waits on data.
+The bottleneck Trainium3SR attacks sits in the decode step. When a model answers a question, it first reads the input — the prefill step, which leans heavily on raw compute. Then it writes the reply one token at a time, and each of those steps means fetching the model's weights from memory again. Even the high-bandwidth memory on modern accelerators makes that trip slow, so token generation stalls while the chip waits on data.
 
 Trainium3SR splits the job in two. Trainium3 keeps handling prefill, while the SRAM chip takes over decode, keeping the weights it needs on the chip itself instead of reaching out to external memory. The two chips work together over Amazon's high-speed networking and a shared software kit, so customers use the same tools they already use on Trainium.
 
