@@ -1,7 +1,8 @@
 ---
-title: "Joomla vá lỗi nghiêm trọng trong bộ nhớ đệm tập tin, có thể dẫn tới thực thi mã — cập nhật lên 5.4.12 hoặc 6.2.2"
+title: "Joomla fixes a critical file-cache flaw that can lead to remote code execution — update to 5.4.12 or 6.2.2"
 summary: "Joomla phát hành 5.4.12 và 6.2.2 ngày 1 tháng 12 để vá lỗi chèn đối tượng PHP trong bộ nhớ đệm tập tin, được chấm 9.4. Các trang dùng bộ nhớ đệm dạng tập tin nên cập nhật ngay."
 date: 2026-12-03T03:00:00Z
+updated: 2026-12-03T06:49:00Z
 section: patch-notes
 tags: [joomla, cms, php, remote-code-execution]
 layout: feature

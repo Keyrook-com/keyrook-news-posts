@@ -1,7 +1,8 @@
 ---
-title: "Chrome 158 vá 229 lỗi, trong đó 21 lỗi nghiêm trọng — khởi động lại trình duyệt để nhận bản cập nhật"
+title: "Chrome 158 patches 229 flaws, 21 of them critical — restart your browser to get the update"
 summary: "Google phát hành bản cập nhật Chrome 158 ngày 1 tháng 12 với 229 bản vá, trong đó 21 lỗi nghiêm trọng, chủ yếu là lỗi bộ nhớ. Người dùng nên cập nhật lên 158.0.8127.107 trở lên."
 date: 2026-12-03T03:00:00Z
+updated: 2026-12-03T06:49:00Z
 section: patch-notes
 tags: [chrome, google, browser, memory-safety]
 layout: feature

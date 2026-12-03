@@ -1,7 +1,8 @@
 ---
-title: "Dan Clancy rời ghế CEO Twitch sau gần bốn năm"
+title: "Dan Clancy steps down as Twitch CEO after nearly four years"
 summary: "Dan Clancy thông báo rời ghế CEO Twitch ngày 2/12/2026 sau gần 4 năm, ở lại tới khi có người kế nhiệm và dự định dành nhiều thời gian stream hơn."
 date: 2026-12-03T03:10:00Z
+updated: 2026-12-03T06:49:00Z
 section: tech
 tags: [twitch, streaming, amazon]
 layout: standard
