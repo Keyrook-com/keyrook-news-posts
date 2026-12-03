@@ -1,7 +1,7 @@
 ---
 title: "Công cụ kiểm thử AI bị lợi dụng để đột nhập nhà mạng, lấy dữ liệu khách chỉ trong vài phút"
 summary: "Microsoft cho biết kẻ tấn công dùng một nền tảng kiểm thử có AI để đột nhập máy chủ Linux của một nhà mạng, truy vấn hồ sơ thuê bao sau 7 phút và cài shell lên ba máy chủ khác sau 13 phút."
-date: "2026-12-03T03:10:00Z"
+date: "2026-12-03T03:05:00Z"
 section: "threat-brief"
 tags: [cyberstrikeai, microsoft, ai-attacks, linux, isps, web-shells]
 layout: "standard"
