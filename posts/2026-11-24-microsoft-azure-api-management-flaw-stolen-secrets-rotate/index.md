@@ -2,7 +2,7 @@
 title: "Azure flaw let attackers steal API secrets — rotate your keys now"
 summary: "Microsoft found a flaw in Azure API Management on 18 November that attackers had already used to steal customers' API credentials. The fix closed the hole on 19 November but does not invalidate keys already taken."
 date: "2026-11-24T11:15:00Z"
-updated: "2026-12-06T01:00:00Z"
+updated: "2026-12-06T01:20:09Z"
 section: "breach-watch"
 tags: ["azure", "api", "cloud", "security"]
 points:
@@ -66,6 +66,11 @@ The extent of the exploitation is still unclear, and no one has said who the att
 3. Check your gateway's runtime version. Open the internal status page on your gateway's own address and read RuntimeVersion: version 0.52.x is patched at build 31936 and above, and 0.53.x at build 31938 and above.
 4. Move secrets out of API Management and into Azure Key Vault, so a flaw like this cannot read them directly.
 
-![What to do about the Azure API flaw](steps.png "What to do about the Azure API flaw")
-
-![A spoken summary of what to do](summary.mp3)
+```gallery
+columns: 1
+wide: true
+items:
+  - file: "steps.png"
+    alt: "What to do about the Azure API flaw"
+    caption: "What to do about the Azure API flaw"
+```
