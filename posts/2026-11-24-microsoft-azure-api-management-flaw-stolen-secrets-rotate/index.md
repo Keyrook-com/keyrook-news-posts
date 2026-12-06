@@ -2,13 +2,19 @@
 title: "Azure flaw let attackers steal API secrets — rotate your keys now"
 summary: "Microsoft found a flaw in Azure API Management on 18 November that attackers had already used to steal customers' API credentials. The fix closed the hole on 19 November but does not invalidate keys already taken."
 date: "2026-11-24T11:15:00Z"
+updated: "2026-12-06T01:20:09Z"
 section: "breach-watch"
 tags: ["azure", "api", "cloud", "security"]
 points:
   - "A flaw in Azure API Management let attackers read secrets stored in customer instances."
   - "Microsoft closed the hole on 19 November, but keys already taken still work."
   - "Only the Classic tiers are affected; v2 and Consumption are not."
+  - "CISA added the flaw to its exploited list on 4 December as CVE-2026-139934, scored 9.8, with a 7 December deadline."
   - "Affected customers must rotate every credential their instances hold."
+cves:
+  - id: CVE-2026-139934
+    affects: "Azure API Management Classic tiers"
+    cvss: 9.8
 affects:
   - name: "Microsoft Azure"
 image:
@@ -25,6 +31,12 @@ sources:
   - title: "NSM deler tiltak mot sårbarhet i Azure API Management"
     publisher: "National Security Authority"
     url: "https://nsm.no/aktuelt/nsm-deler-tiltak-mot-sarbarhet-i-azure-api-management"
+  - title: "CVE-2026-139934"
+    publisher: "Microsoft Security Response Center"
+    url: "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934"
+  - title: "Known Exploited Vulnerabilities Catalog"
+    publisher: "CISA"
+    url: "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934"
 ---
 
 Microsoft has warned customers that a flaw in its Azure API Management service was already being used to steal API credentials before the company found it. Microsoft closed the hole on 19 November, but the fix does not cancel keys that attackers may already have taken — so every affected customer has to rotate them by hand.
@@ -37,7 +49,7 @@ Only the Classic tiers are affected — Developer, Basic, Standard and Premium. 
 
 What was exposed: secrets stored in Named Values, client secrets for identity providers and for OpenID Connect providers, subscription keys, and tokens used to call the direct management API. Microsoft says customers were exposed and an unauthorised party could have used the flaw to reach secrets stored in Classic instances before Microsoft found the problem.
 
-The flaw has no CVE number and no public advisory. Microsoft told affected customers through a private Azure Service Health notice, and has not commented publicly. Norway's security authority published its own notice on 20 November and updated it on 23 November.
+The flaw now has a CVE number: CVE-2026-139934, scored 9.8, and CISA added it to its Known Exploited Vulnerabilities catalog on 4 December, with a 7 December deadline for US federal agencies to fix it. Microsoft has published an advisory for the CVE. Microsoft first told affected customers through a private Azure Service Health notice; Norway's security authority published its own notice on 20 November and updated it on 23 November.
 
 ## What this means for you
 
@@ -54,6 +66,11 @@ The extent of the exploitation is still unclear, and no one has said who the att
 3. Check your gateway's runtime version. Open the internal status page on your gateway's own address and read RuntimeVersion: version 0.52.x is patched at build 31936 and above, and 0.53.x at build 31938 and above.
 4. Move secrets out of API Management and into Azure Key Vault, so a flaw like this cannot read them directly.
 
-![What to do about the Azure API flaw](steps.png "What to do about the Azure API flaw")
-
-![A spoken summary of what to do](summary.mp3)
+```gallery
+columns: 1
+wide: true
+items:
+  - file: "steps.png"
+    alt: "What to do about the Azure API flaw"
+    caption: "What to do about the Azure API flaw"
+```
