@@ -2,6 +2,7 @@
 title: "Woolworths confirms Everyday Rewards database breach holding 14 million records"
 summary: "Woolworths said on 4 December 2026 that criminals got into a customer database holding about 14 million Australian records. Names, birth dates, addresses and card numbers were accessed; passwords and payment details were not."
 date: 2026-12-04T12:30:00Z
+updated: "2026-12-07T08:15:00Z"
 section: breach-watch
 tags: [data-breach, privacy, phishing]
 layout: standard
@@ -12,6 +13,7 @@ points:
   - "Names, birth dates, home addresses, email addresses, phone numbers and Everyday Rewards card numbers were accessed. How many people are affected is still being counted."
   - "Passwords, payment card details, bank details and ID documents were not touched. Customers in New Zealand are not affected."
   - "The Everyday Rewards app and website are restricted while the database stays offline. Shops and online ordering work as usual."
+  - "On 7 December the ABC reported a dark-web seller offering what he claims is data from 10.3 million customers for US$100,000 to US$200,000. Woolworths has not verified the data."
 affects:
   - { name: "Woolworths Group" }
 image:
@@ -31,6 +33,12 @@ sources:
   - url: https://aapnews.aap.com.au/news/woolworths-hit-by-cyber-attack-hours-after-court-ruling
     title: "Woolworths hit by cyber attack hours after court ruling"
     publisher: "AAP"
+  - url: https://www.rnz.co.nz/news/crime-and-justice/3065950/hackers-advertise-personal-data-of-10-point-3-million-woolworths-customers-on-dark-web
+    title: "Hackers advertise personal data of 10.3 million Woolworths customers on dark web"
+    publisher: "RNZ"
+  - url: https://insideretail.com.au/digital/stolen-woolworths-customer-data-for-sale-on-dark-web-202612
+    title: "Stolen Woolworths customer data 'for sale' on dark web"
+    publisher: "Inside Retail Australia"
 ---
 
 Australia's biggest supermarket chain has confirmed a break-in at its customer database, days before Christmas shopping peaks. Woolworths Group said on Friday 4 December 2026 that criminals reached a database holding about 14 million Australian member and customer records, roughly half the country's population. The company has not yet said how many people are actually affected, only that the count is under way. Fourteen million is the size of the database, not a confirmed victim count.
@@ -95,7 +103,22 @@ items:
   - date: "4 Dec 2026"
     title: "Regulators notified"
     body: "The Australian Cyber Security Centre and the Office of the Australian Information Commissioner are told, and outside cybersecurity specialists are brought in to investigate."
+  - date: "7 Dec 2026"
+    title: "Data listed for sale"
+    body: "The ABC reports a dark-web user offering what he claims is data from 10.3 million Woolworths customers for US$100,000 to US$200,000. Woolworths has not verified the data."
 ```
+
+## Data listed for sale on the dark web
+
+Three days after the disclosure, the stolen data appeared for sale. Early on Monday 7 December, the ABC reported that a dark-web user calling himself KrimCo had listed what he claims is data from 10.3 million Woolworths customers, at a price of US$100,000 to US$200,000, with a small sample posted alongside the offer. The listing describes a 93-gigabyte file and presents the data as one of the worst breaches in Australian history.
+
+That 10.3 million figure is the seller's claim, not a confirmed count. Woolworths says it has seen a sample of the data claimed to relate to its customers but has not verified it, and it did not know about the listing until the ABC contacted the company. A cyber forensics specialist who reviewed the listing told the ABC that only a buyer or Woolworths itself could confirm whether the material is genuine, while adding that, at face value, it looks like a legitimate sale — and that the seller has sold data before. Woolworths says it is examining the material with external experts and the authorities.
+
+The fields in the listing match what Woolworths already confirmed was accessed: names, birth dates, home addresses, email addresses, phone numbers and Everyday Rewards card numbers. Passwords, payment card details, bank details and identity documents were not part of the breach, and New Zealand customers are not affected.
+
+A listing like this raises the stakes for the phishing warning below: anyone who buys the data can address victims by name and quote their birth date and card number. Treat unexpected messages about the breach, points or refunds as suspect, and never click a link in one.
+
+Woolworths also says the Bank for Christmas rewards dollars it locked on Friday are safe, unlocked and ready to use.
 
 ## What to do now
 
@@ -114,6 +137,6 @@ items:
     body: "Forward scam texts and emails to Scamwatch, Australia's scam-reporting service, so the messages can be tracked and blocked."
 ```
 
-The disclosure lands in a rough week for Australian retail. Two days earlier, Dan Murphy's confirmed unauthorised access to its My Dan's membership platform, affecting under 0.5 per cent of its members. Coles, the second-largest grocer, is working to secure its own network after a separate incident disclosed in November, with no customer data known to have been taken. Woolworths has not named a threat actor, and chief executive Amanda Bardwell said no ransom demand had been received so far. No known criminal group has claimed the breach.
+The disclosure lands in a rough week for Australian retail. Two days earlier, Dan Murphy's confirmed unauthorised access to its My Dan's membership platform, affecting under 0.5 per cent of its members. Coles, the second-largest grocer, is working to secure its own network after a separate incident disclosed in November, with no customer data known to have been taken. Woolworths has not named a threat actor, and chief executive Amanda Bardwell said no ransom demand had been received so far. When the breach was disclosed, no criminal group had publicly claimed it. Three days later, a dark-web user calling himself KrimCo listed what he claims is data from 10.3 million Woolworths customers for sale, as described above. Woolworths has not verified the data.
 
 Woolworths says it is notifying all customers about the incident, and will update affected customers directly as the investigation goes on. The company's [statement](https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html) carries the full list of what was accessed and what was not, plus answers to common questions.
