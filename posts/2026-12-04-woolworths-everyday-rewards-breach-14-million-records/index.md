@@ -1,8 +1,8 @@
 ---
 title: "Woolworths confirms Everyday Rewards database breach holding 14 million records"
-summary: "Woolworths said on 4 December 2026 that criminals got into a customer database holding about 14 million Australian records. Names, birth dates, addresses and card numbers were accessed; passwords and payment details were not."
+summary: "Woolworths said on 4 December 2026 that criminals got into a customer database holding about 14 million Australian records. On 8 December it shut online shopping and Everyday Rewards after finding intruder activity in more systems."
 date: 2026-12-04T12:30:00Z
-updated: "2026-12-07T08:15:00Z"
+updated: "2026-12-09T13:10:00Z"
 section: breach-watch
 tags: [data-breach, privacy, phishing]
 layout: standard
@@ -12,7 +12,9 @@ points:
   - "Criminals got into a Woolworths customer database holding about 14 million Australian member and customer records."
   - "Names, birth dates, home addresses, email addresses, phone numbers and Everyday Rewards card numbers were accessed. How many people are affected is still being counted."
   - "Passwords, payment card details, bank details and ID documents were not touched. Customers in New Zealand are not affected."
-  - "The Everyday Rewards app and website are restricted while the database stays offline. Shops and online ordering work as usual."
+  - "The Everyday Rewards app and website are restricted while the database stays offline. Shops stay open, and customers can still scan their card to earn points in store."
+  - "On 8 December Woolworths shut online shopping and Everyday Rewards for Woolworths supermarkets in Australia and New Zealand, BIG W and Milkrun, after finding possible intruder activity in more systems. The shutdown stayed in place on 9 December, its second day."
+  - "Online orders for 8 and 9 December cannot be picked or packed and are being refunded. Woolworths Group gift cards cannot be used or bought while the shutdown lasts."
   - "On 7 December the ABC reported a dark-web seller offering what he claims is data from 10.3 million customers for US$100,000 to US$200,000. Woolworths has not verified the data."
 affects:
   - { name: "Woolworths Group" }
@@ -39,6 +41,9 @@ sources:
   - url: https://insideretail.com.au/digital/stolen-woolworths-customer-data-for-sale-on-dark-web-202612
     title: "Stolen Woolworths customer data 'for sale' on dark web"
     publisher: "Inside Retail Australia"
+  - url: https://insidefmcg.com.au/2026/12/09/woolworths-refunds-online-orders-as-websites-remain-down/
+    title: "Woolworths refunds online orders as websites remain down"
+    publisher: "Inside FMCG"
 ---
 
 Australia's biggest supermarket chain has confirmed a break-in at its customer database, days before Christmas shopping peaks. Woolworths Group said on Friday 4 December 2026 that criminals reached a database holding about 14 million Australian member and customer records, roughly half the country's population. The company has not yet said how many people are actually affected, only that the count is under way. Fourteen million is the size of the database, not a confirmed victim count.
@@ -89,7 +94,15 @@ columns:
       - "Records of customers in New Zealand"
 ```
 
-Woolworths has restricted access to the Everyday Rewards app and website as a precaution, to protect customer data and points balances. The database itself has been contained and will stay offline until the investigation ends. Shops and online ordering are open as usual, and customers can still scan their card and earn points.
+On Tuesday 8 December, Woolworths told the stock exchange it was investigating a further cyber security incident, after finding potential unauthorised activity by cyber criminals across additional systems. It isolated the affected systems and temporarily shut down online shopping and Everyday Rewards for Woolworths supermarkets in Australia and New Zealand, BIG W and Milkrun. The shutdown stayed in place on 9 December, its second day, and the company says it does not yet know when online services will return.
+
+## Online shopping shut after a second incident
+
+The second incident is separate from the customer database breach announced on 4 December, Woolworths said, though it has not said whether it is a separate attack or part of the original intrusion. The shutdown covers online grocery ordering, home delivery and straight-to-boot services, the Milkrun fast delivery app, the Everyday Rewards hub, and the online stores of Big W, Dan Murphy's and BWS. All pending online orders are being cancelled and refunded, and Woolworths says most refunds for orders that were not delivered have already been processed.
+
+Everyday Rewards services apart from scanning a card to earn points in store are offline, including discounts and viewing or spending points balances, among them Bank for Christmas. Woolworths Group gift cards, including Wish, Simply Groceries, Essentials, BIG W, Dan Murphy's and BWS cards, cannot be used or bought for now. The company says it is working with the Australian Signals Directorate, the National Office of Cyber Security, government agencies and outside cyber experts, and the NSW Police Cybercrime Squad investigation continues.
+
+Chief executive Amanda Bardwell told reporters on Wednesday afternoon that she had taken the difficult but necessary decision to shut the online business to protect customers and the business from further criminal activity, and apologised for the disruption at a busy time of year. Woolworths has not said whether any new customer or company data was reached, how the activity was found, or who is responsible.
 
 ```timeline
 title: "How the breach unfolded"
@@ -106,7 +119,15 @@ items:
   - date: "7 Dec 2026"
     title: "Data listed for sale"
     body: "The ABC reports a dark-web user offering what he claims is data from 10.3 million Woolworths customers for US$100,000 to US$200,000. Woolworths has not verified the data."
+  - date: "8 Dec 2026"
+    title: "Second incident found"
+    body: "Woolworths tells the stock exchange it is investigating a further incident, with potential unauthorised activity across additional systems. Online shopping and Everyday Rewards are shut for Woolworths supermarkets in Australia and New Zealand, BIG W and Milkrun. Orders for 8 and 9 December will be refunded."
+  - date: "9 Dec 2026"
+    title: "Online still down, refunds under way"
+    body: "Online services stay offline for a second day. Woolworths says all pending online orders will be cancelled and refunded, and most refunds for undelivered orders have already been processed. The chief executive apologises and says there is no timeline yet for restoring online shopping."
+    tone: red
 ```
+
 
 ## Data listed for sale on the dark web
 
@@ -118,7 +139,7 @@ The fields in the listing match what Woolworths already confirmed was accessed: 
 
 A listing like this raises the stakes for the phishing warning below: anyone who buys the data can address victims by name and quote their birth date and card number. Treat unexpected messages about the breach, points or refunds as suspect, and never click a link in one.
 
-Woolworths also says the Bank for Christmas rewards dollars it locked on Friday are safe, unlocked and ready to use.
+Bank for Christmas balances cannot be spent while the shutdown lasts: all Everyday Rewards services apart from scanning a card to earn points in store are offline, including discounts and viewing or spending points balances.
 
 ## What to do now
 
