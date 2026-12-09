@@ -1,8 +1,8 @@
 ---
 title: "LG Energy Solution halts all plants worldwide after cyberattack"
-summary: "LG Energy Solution detected a cyberattack early on 6 December and shut its network systems, halting production at all 15 plants worldwide. Thirteen were running again by 8 a.m. on 8 December; the last two restart after safety checks."
+summary: "LG Energy Solution detected a cyberattack early on 6 December and halted production at all 15 plants worldwide. Fourteen were running again by the morning of 9 December, and police have opened a formal investigation."
 date: 2026-12-07T13:00:00Z
-updated: 2026-12-08T13:00:00Z
+updated: 2026-12-09T13:10:00Z
 section: breach-watch
 tags: [data-breach, ransomware, privacy]
 layout: standard
@@ -10,7 +10,8 @@ accent: red
 kicker: "Breach Watch"
 points:
   - "A cyberattack detected early on 6 December forced LG Energy Solution to halt production at all 15 plants worldwide."
-  - "Thirteen plants resumed by 8 a.m. on 8 December; the last two, in Nanjing and Indonesia, restart in phases after safety checks."
+  - "Fourteen plants resumed by the morning of 9 December, including the joint venture plant in Karawang, Indonesia, which restarted on the evening of 8 December. The last one, Nanjing Plant 2 in China, was due back on the afternoon of 9 December."
+  - "Police upgraded the case to a formal investigation on 8 December, announced on 9 December. The company says the malicious code was blocked before it could activate, and no theft of technology or data has been confirmed."
   - "Korean outlet Hankyung reported signs of a possible personal data leak and a notification to the privacy regulator; the company has not confirmed a leak."
   - "A separate 27 November leak exposed some employee email addresses; the company is checking whether the two incidents are linked."
 affects:
@@ -44,9 +45,15 @@ sources:
   - url: https://ailetter.ai.kr/en/d/2026-12-07/6
     title: "LG Energy Solution restarts 7 of 15 plants after cyberattack, reports possible personal data leak"
     publisher: "AI News Daily"
+  - url: https://en.sedaily.com/society/2026/12/09/police-open-formal-probe-into-lg-energy-solution-cyberattack
+    title: "Police Open Formal Probe Into LG Energy Solution Cyberattack"
+    publisher: "Seoul Economic Daily"
+  - url: https://www.koreajoongangdaily.com/business/lg-energy-expects-to-restart-all-battery-plants-by-wednesday-afternoon/13013888
+    title: "LG Energy Solution restarts global battery plants after cyberattack"
+    publisher: "Korea JoongAng Daily"
 ---
 
-LG Energy Solution, the South Korean battery maker that supplies Tesla and General Motors, halted production at every one of its 15 plants worldwide after detecting a cyberattack in the early hours of Sunday 6 December. The company shut its network systems to stop the attack spreading, reported the incident to the Korea Internet and Security Agency, and by Tuesday morning, 8 December, had 13 plants running again. The remaining two — a second plant in Nanjing, China, and the joint venture plant in Karawang, Indonesia — restart in phases after safety checks, and Korean press reports the company aims to have every plant back by the morning of 9 December.
+LG Energy Solution, the South Korean battery maker that supplies Tesla and General Motors, halted production at every one of its 15 plants worldwide after detecting a cyberattack in the early hours of Sunday 6 December. The company shut its network systems to stop the attack spreading, reported the incident to the Korea Internet and Security Agency, and by Tuesday morning, 8 December, had 13 plants running again. By the morning of Wednesday 9 December, 14 were back, after the joint venture plant in Karawang, Indonesia, restarted on the evening of 8 December. The last one, a second plant in Nanjing, China, was expected to resume on the afternoon of 9 December, which would put every plant back about 80 hours after the shutdown began.
 
 Korean press describes the attack as suspected ransomware. The company has not confirmed encryption, a ransom demand or data theft, and no group has claimed the attack. It is the first time the company has ordered a simultaneous shutdown of production sites across South Korea, the United States, Canada, Poland, Indonesia and China.
 
@@ -57,8 +64,8 @@ items:
   - value: "15"
     label: "Plants halted worldwide"
     tone: red
-  - value: "13"
-    label: "Plants back by 8 a.m. on 8 December"
+  - value: "14"
+    label: "Plants back by the morning of 9 December"
     tone: green
   - value: "23.6T won"
     label: "Company revenue last year; the halted plants account for nearly a third of it"
@@ -76,7 +83,7 @@ Treat the leak as possible, not confirmed, until the company or the regulator sa
 
 LG CNS said on 6 December that it found signs of a suspected intrusion in the cloud PC environment it operates for some LG affiliates. It shut the affected systems and suspended employee access, then restored some of them. It has not said whether the intrusion is linked to the attack on LG Energy Solution. Other affiliates, including LG Electronics and LG Display, paused intranet access for security checks while they looked for intrusions of their own.
 
-The cyber terrorism unit of the Korean National Police Agency's National Office of Investigation has opened a preliminary inquiry into the attack.
+The cyber terrorism unit of the Korean National Police Agency's National Office of Investigation upgraded its inquiry into the attack to a formal investigation on 8 December, and announced the move on 9 December. The company's own investigation found that the systems were shut down before the infiltrating malicious code could activate, and no direct damage, such as theft of technology or information or loss of control over the plants, has been confirmed so far.
 
 ## The earlier leak is separate — for now
 
@@ -92,7 +99,7 @@ items:
   - title: "Treat credential and payment requests with care"
     body: "No customer data leak has been confirmed, but a message claiming to be from LG Energy Solution and asking for a password, a code or a payment deserves a second look."
   - title: "Watch for follow-up notices"
-    body: "The company aims to have all 15 plants back by the morning of 9 December. If it confirms a data leak, expect a notice naming who is affected and what was exposed."
+    body: "The company expected all 15 plants back by the afternoon of 9 December. If it confirms a data leak, expect a notice naming who is affected and what was exposed."
 ```
 
 ## How the attack unfolded
@@ -118,5 +125,13 @@ items:
   - date: "8 Dec 2026"
     title: "Thirteen plants resume"
     body: "By 8 a.m., 13 of the 15 plants have completed system checks and resumed, including the Ochang plants in South Korea. The second Nanjing plant and the Indonesia joint venture remain down pending safety checks."
+    tone: green
+  - date: "8 Dec 2026"
+    title: "Fourteenth plant resumes"
+    body: "The joint venture plant in Karawang, Indonesia, completes system recovery and resumes production on the evening of 8 December. Fourteen of 15 plants are running."
+    tone: green
+  - date: "9 Dec 2026"
+    title: "Formal police investigation"
+    body: "Police announce the case has been upgraded from a preliminary inquiry to a formal investigation. The company says the malicious code was blocked before activation and no theft of technology or data has been confirmed. Nanjing Plant 2 is expected to resume that afternoon."
     tone: green
 ```
