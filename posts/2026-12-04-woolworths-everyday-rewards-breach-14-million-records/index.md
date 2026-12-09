@@ -2,7 +2,7 @@
 title: "Woolworths confirms Everyday Rewards database breach holding 14 million records"
 summary: "Woolworths said on 4 December 2026 that criminals got into a customer database holding about 14 million Australian records. On 8 December it shut online shopping and Everyday Rewards after finding intruder activity in more systems."
 date: 2026-12-04T12:30:00Z
-updated: "2026-12-09T13:10:00Z"
+updated: "2026-12-09T13:38:00Z"
 section: breach-watch
 tags: [data-breach, privacy, phishing]
 layout: standard
@@ -13,8 +13,7 @@ points:
   - "Names, birth dates, home addresses, email addresses, phone numbers and Everyday Rewards card numbers were accessed. How many people are affected is still being counted."
   - "Passwords, payment card details, bank details and ID documents were not touched. Customers in New Zealand are not affected."
   - "The Everyday Rewards app and website are restricted while the database stays offline. Shops stay open, and customers can still scan their card to earn points in store."
-  - "On 8 December Woolworths shut online shopping and Everyday Rewards for Woolworths supermarkets in Australia and New Zealand, BIG W and Milkrun, after finding possible intruder activity in more systems. The shutdown stayed in place on 9 December, its second day."
-  - "Online orders for 8 and 9 December cannot be picked or packed and are being refunded. Woolworths Group gift cards cannot be used or bought while the shutdown lasts."
+  - "On 8 December Woolworths shut online shopping and Everyday Rewards after finding possible intruder activity in more systems. Orders for 8 and 9 December are being refunded."
   - "On 7 December the ABC reported a dark-web seller offering what he claims is data from 10.3 million customers for US$100,000 to US$200,000. Woolworths has not verified the data."
 affects:
   - { name: "Woolworths Group" }
