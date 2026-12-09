@@ -2,6 +2,7 @@
 title: "Australia Post breach exposes data of 5 million customers and 388,000 staff"
 summary: "Australia Post said on 8 December that attackers reached data of about five million customers and about 388,000 staff through two test environments. No banking or ID documents were taken."
 date: 2026-12-09T13:05:00Z
+updated: "2026-12-09T13:38:00Z"
 section: breach-watch
 tags: [data-breach, privacy]
 layout: feature
@@ -9,7 +10,7 @@ accent: red
 kicker: "Breach Watch"
 points:
   - "Australia Post found the intrusion on Friday 4 December and disclosed it on Tuesday 8 December. About five million customers are affected, with data limited to name, address and email."
-  - "Chief executive Paul Graham said on 9 December that about 388,000 current and former team members were affected, up from the 335,000 in the written statement. Staff data may include phone numbers, birth dates, salary details and super fund names."
+  - "Chief executive Paul Graham said on 9 December that about 388,000 current and former team members were affected, up from 335,000 in the written statement."
   - "The attackers reached two pre-production test environments, not the core systems. Parcel, mail and post office services are running as usual."
   - "No banking or credit card details and no identity documents were taken. No ransom has been demanded and the attacker is not yet known."
   - "Australia Post has started notifying affected customers and staff, and warns it will never contact anyone seeking personal banking details."
