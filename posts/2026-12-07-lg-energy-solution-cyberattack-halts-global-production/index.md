@@ -2,7 +2,7 @@
 title: "LG Energy Solution halts all plants worldwide after cyberattack"
 summary: "LG Energy Solution detected a cyberattack early on 6 December and halted production at all 15 plants worldwide. Fourteen were running again by the morning of 9 December, and police have opened a formal investigation."
 date: 2026-12-07T13:00:00Z
-updated: 2026-12-09T13:10:00Z
+updated: 2026-12-09T13:38:00Z
 section: breach-watch
 tags: [data-breach, ransomware, privacy]
 layout: standard
@@ -10,8 +10,8 @@ accent: red
 kicker: "Breach Watch"
 points:
   - "A cyberattack detected early on 6 December forced LG Energy Solution to halt production at all 15 plants worldwide."
-  - "Fourteen plants resumed by the morning of 9 December, including the joint venture plant in Karawang, Indonesia, which restarted on the evening of 8 December. The last one, Nanjing Plant 2 in China, was due back on the afternoon of 9 December."
-  - "Police upgraded the case to a formal investigation on 8 December, announced on 9 December. The company says the malicious code was blocked before it could activate, and no theft of technology or data has been confirmed."
+  - "Fourteen plants resumed by the morning of 9 December, including the joint venture plant in Karawang, Indonesia. The last one, Nanjing Plant 2, was due back that afternoon."
+  - "Police upgraded the case to a formal investigation on 8 December, announced on 9 December. The company says no theft of technology or data has been confirmed."
   - "Korean outlet Hankyung reported signs of a possible personal data leak and a notification to the privacy regulator; the company has not confirmed a leak."
   - "A separate 27 November leak exposed some employee email addresses; the company is checking whether the two incidents are linked."
 affects:
