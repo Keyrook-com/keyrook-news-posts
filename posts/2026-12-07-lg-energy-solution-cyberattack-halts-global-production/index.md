@@ -1,8 +1,8 @@
 ---
 title: "LG Energy Solution halts all plants worldwide after cyberattack"
-summary: "LG Energy Solution detected a cyberattack early on 6 December and halted production at all 15 plants worldwide. Fourteen were running again by the morning of 9 December, and police have opened a formal investigation."
+summary: "LG Energy Solution detected a cyberattack early on 6 December and halted production at all 15 plants worldwide. All 15 were running again by 10 p.m. on 9 December, and police have opened a formal investigation."
 date: 2026-12-07T13:00:00Z
-updated: 2026-12-09T13:38:00Z
+updated: 2026-12-10T01:05:00Z
 section: breach-watch
 tags: [data-breach, ransomware, privacy]
 layout: standard
@@ -10,7 +10,7 @@ accent: red
 kicker: "Breach Watch"
 points:
   - "A cyberattack detected early on 6 December forced LG Energy Solution to halt production at all 15 plants worldwide."
-  - "Fourteen plants resumed by the morning of 9 December, including the joint venture plant in Karawang, Indonesia. The last one, Nanjing Plant 2, was due back that afternoon."
+  - "All 15 plants were running again by 10 p.m. on 9 December, about 87 hours after the shutdown. Nanjing Plant 2 in China was the last to restart."
   - "Police upgraded the case to a formal investigation on 8 December, announced on 9 December. The company says no theft of technology or data has been confirmed."
   - "Korean outlet Hankyung reported signs of a possible personal data leak and a notification to the privacy regulator; the company has not confirmed a leak."
   - "A separate 27 November leak exposed some employee email addresses; the company is checking whether the two incidents are linked."
@@ -21,6 +21,12 @@ image:
   alt: "Aerial view of LG Energy Solution's Ochang energy plant"
   caption: "Image: MoneyToday"
 sources:
+  - url: https://www.mt.co.kr/en/industry/2026/12/09/2026120922380929079
+    title: "LG Energy Solution resumes production at all plants 87 hours after cyberattack, vows stronger security"
+    publisher: "MoneyToday"
+  - url: https://en.sedaily.com/economy/2026/12/09/lg-energy-solution-restarts-all-15-global-plants-87-hours
+    title: "LG Energy Solution Restarts All 15 Global Plants 87 Hours After Cyberattack"
+    publisher: "Seoul Economic Daily"
   - url: https://www.mt.co.kr/en/industry/2026/12/08/2026120808265885236
     title: "LG Energy Solution says 13 of its 15 global production facilities have resumed operations"
     publisher: "MoneyToday"
@@ -53,7 +59,7 @@ sources:
     publisher: "Korea JoongAng Daily"
 ---
 
-LG Energy Solution, the South Korean battery maker that supplies Tesla and General Motors, halted production at every one of its 15 plants worldwide after detecting a cyberattack in the early hours of Sunday 6 December. The company shut its network systems to stop the attack spreading, reported the incident to the Korea Internet and Security Agency, and by Tuesday morning, 8 December, had 13 plants running again. By the morning of Wednesday 9 December, 14 were back, after the joint venture plant in Karawang, Indonesia, restarted on the evening of 8 December. The last one, a second plant in Nanjing, China, was expected to resume on the afternoon of 9 December, which would put every plant back about 80 hours after the shutdown began.
+LG Energy Solution, the South Korean battery maker that supplies Tesla and General Motors, halted production at every one of its 15 plants worldwide after detecting a cyberattack in the early hours of Sunday 6 December. The company shut its network systems to stop the attack spreading, reported the incident to the Korea Internet and Security Agency, and by Tuesday morning, 8 December, had 13 plants running again. By the morning of Wednesday 9 December, 14 were back, after the joint venture plant in Karawang, Indonesia, restarted on the evening of 8 December. The last one, a second plant in Nanjing, China, resumed that evening, and by 10 p.m. all 15 plants were running again, about 87 hours after the shutdown began.
 
 Korean press describes the attack as suspected ransomware. The company has not confirmed encryption, a ransom demand or data theft, and no group has claimed the attack. It is the first time the company has ordered a simultaneous shutdown of production sites across South Korea, the United States, Canada, Poland, Indonesia and China.
 
@@ -64,8 +70,8 @@ items:
   - value: "15"
     label: "Plants halted worldwide"
     tone: red
-  - value: "14"
-    label: "Plants back by the morning of 9 December"
+  - value: "15"
+    label: "Plants back by 10 p.m. on 9 December"
     tone: green
   - value: "23.6T won"
     label: "Company revenue last year; the halted plants account for nearly a third of it"
@@ -99,7 +105,7 @@ items:
   - title: "Treat credential and payment requests with care"
     body: "No customer data leak has been confirmed, but a message claiming to be from LG Energy Solution and asking for a password, a code or a payment deserves a second look."
   - title: "Watch for follow-up notices"
-    body: "The company expected all 15 plants back by the afternoon of 9 December. If it confirms a data leak, expect a notice naming who is affected and what was exposed."
+    body: "All 15 plants were back by 10 p.m. on 9 December. If the company confirms a data leak, expect a notice naming who is affected and what was exposed."
 ```
 
 ## How the attack unfolded
@@ -132,6 +138,10 @@ items:
     tone: green
   - date: "9 Dec 2026"
     title: "Formal police investigation"
-    body: "Police announce the case has been upgraded from a preliminary inquiry to a formal investigation. The company says the malicious code was blocked before activation and no theft of technology or data has been confirmed. Nanjing Plant 2 is expected to resume that afternoon."
+    body: "Police announce the case has been upgraded from a preliminary inquiry to a formal investigation. The company says the malicious code was blocked before activation and no theft of technology or data has been confirmed."
+    tone: green
+  - date: "9 Dec 2026"
+    title: "All 15 plants resume"
+    body: "Nanjing Plant 2 in China, the last site still down, resumes in the evening. By 10 p.m., all 15 plants are running again, about 87 hours after the shutdown."
     tone: green
 ```
