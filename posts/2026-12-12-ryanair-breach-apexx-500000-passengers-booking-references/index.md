@@ -1,0 +1,122 @@
+---
+title: "Ryanair breach at APEXX exposes 500,000 passengers' booking references"
+summary: "Ryanair confirmed on 11 December 2026 that a breach at payment provider APEXX exposed names, contact details and booking references for about 500,000 passengers, but no payment data."
+date: 2026-12-12T00:55:00Z
+section: breach-watch
+tags: [data-breach, privacy, phishing]
+layout: feature
+accent: red
+kicker: "Confirmed breach"
+toc: true
+points:
+  - "Ryanair confirmed the APEXX breach on 11 December 2026; the database was accessed on or around 3 December."
+  - "Names, contact details and flight booking references for about 500,000 passengers were exposed."
+  - "No payment information was compromised, Ryanair and APEXX say, and Ryanair's own systems were not hit."
+  - "Online changes to affected bookings are restricted, and APEXX is not processing Ryanair payments for now."
+  - "The real risk is targeted phishing that quotes a genuine booking reference."
+affects:
+  - { name: "Ryanair", logo: ryanair }
+  - { name: "APEXX" }
+image:
+  file: "ryanair-boeing-737-landing.jpg"
+  alt: "A Ryanair Boeing 737 taxiing on a runway"
+  caption: "Image: Hugo LUC / Wikimedia Commons (CC BY-SA 4.0)"
+sources:
+  - url: https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/
+    title: "Ryanair data breach at payment provider impacts 500,000 passengers"
+    publisher: "BleepingComputer"
+  - url: https://live.euronext.com/en/financial-news/ryanair-passenger-data-exposed-third-party-payment-provider-breach
+    title: "Ryanair passenger data exposed in third-party payment provider breach"
+    publisher: "Reuters via Euronext"
+  - url: https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html
+    title: "Ryanair Confirms 500,000 Passengers Exposed in Breach at Payment Firm Apexx"
+    publisher: "Security Affairs"
+---
+
+A breach at APEXX, the company that handles some Ryanair payments, has exposed personal details for about 500,000 passengers. Ryanair confirmed the incident on 11 December 2026 and said the intruder reached an APEXX database on or around 3 December. The airline's own systems were not affected, it said, and no payment information was taken.
+
+What did get out is the combination scammers value most: a passenger's name, a way to contact them, and the booking reference for a real flight. Ryanair is writing to everyone affected, has reported the breach to Ireland's Data Protection Commission, and has stopped APEXX from processing its payments until the incident is fully resolved.
+
+```stats
+wide: true
+caption: "Figures from Ryanair's 11 December 2026 confirmation"
+items:
+  - value: "500,000"
+    label: "Passengers affected"
+    note: "Names, contact details and booking references"
+    tone: red
+  - value: "3 Dec"
+    label: "Database accessed"
+    note: "On or around this date, per customer notices"
+  - value: "11 Dec"
+    label: "Breach confirmed"
+    note: "Eight days after the access"
+  - value: "None"
+    label: "Payment data taken"
+    note: "According to Ryanair"
+    tone: green
+```
+
+## Why a booking reference matters
+
+A booking reference looks harmless next to a card number. In practice it is a key. Paired with a surname, it is often enough to open a reservation on an airline website, see the route and dates, and in some cases change seats, add bags or alter contact details. Ryanair has moved to close that door: for affected bookings, online changes to passenger names, flight dates, times and routes are switched off, and those changes now have to go through its customer service team. Adding baggage or reserving seats online still works.
+
+The second use is persuasion. A message that quotes your real flight and reference number reads like the airline itself, which is exactly the warning Ryanair put in its customer notices. The airline says it will never ask for a full card number or security code by email, text or phone.
+
+```compare
+wide: true
+columns:
+  - title: "Confirmed exposed"
+    tone: red
+    icon: warning
+    items:
+      - "Passenger names"
+      - "Contact details"
+      - "Flight booking reference numbers"
+  - title: "Said to be safe"
+    tone: green
+    icon: shield-check
+    items:
+      - "Payment information"
+      - "Ryanair's own IT systems"
+      - "Online name, date and route changes on affected bookings, now restricted"
+```
+
+## The supplier question
+
+APEXX is a London-based payment orchestration firm, the layer that routes a checkout across payment methods and currencies. Reuters noted that its other clients include Virgin Atlantic, Jet2, TUI and ASOS. Neither Ryanair nor APEXX has said whether any other client's customers are involved, how the database was entered, or which travel dates the 500,000 records cover. APEXX says the incident was quickly contained, that independent specialists have confirmed the containment, and that its wider services are running normally.
+
+That leaves a familiar gap. Passengers are told to watch for phishing, but not which bookings sit in the stolen set beyond the individual notices. Anyone who booked with Ryanair and has not seen a notice should still treat a message quoting booking details as unverified until they check it themselves.
+
+```timeline
+title: "How the incident unfolded"
+items:
+  - date: "3 Dec 2026"
+    title: "APEXX database accessed"
+    body: "An unauthorised third party reaches APEXX systems holding Ryanair passenger names, contact details and booking references."
+  - date: "11 Dec 2026"
+    title: "Ryanair confirms the breach"
+    body: "The airline puts the figure at about 500,000 passengers, says no payment data was taken, and starts notifying affected customers."
+  - date: "11 Dec 2026"
+    title: "Payments paused, bookings locked down"
+    body: "APEXX stops processing Ryanair payments and online changes to affected bookings are restricted while the investigation continues."
+```
+
+## What passengers should do now
+
+```steps
+title: "Protect your booking after the APEXX breach"
+items:
+  - title: "Check messages through the app, not the link"
+    body: "If an email or text mentions a refund, a schedule change or a fee, open the Ryanair app or type the airline address yourself. A correct booking reference in the message proves nothing now."
+  - title: "Never hand over card details on request"
+    body: "Ryanair says it will never ask for your full card number or security code by email, text or phone. Any message that does is a scam, however accurate the flight details look."
+  - title: "Review the booking for changes"
+    body: "Open your reservation through a channel you chose and check the contact email, phone number, seats and bags. Report anything you did not change to Ryanair customer service."
+  - title: "Use the phone for real changes"
+    body: "Name, date, time and route changes on affected bookings cannot be made online for now. Call Ryanair on a number from its own site, not from a message."
+  - title: "Watch for follow-up scams"
+    body: "Expect fake refund, compensation and rebooking offers in the coming weeks. The stolen contact details make those messages easy to personalise."
+```
+
+The breach is a reminder that the weakest copy of your data is often not at the company you bought from, but at a supplier you never chose. Until APEXX explains how its database was reached and whether other airlines' passengers are in the same set, the booking reference in a stranger's message should be treated as decoration, not proof.
