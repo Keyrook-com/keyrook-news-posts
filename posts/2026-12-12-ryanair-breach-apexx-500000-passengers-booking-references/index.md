@@ -1,7 +1,8 @@
 ---
 title: "Ryanair breach at APEXX exposes 500,000 passengers' booking references"
-summary: "Ryanair confirmed on 11 December 2026 that a breach at payment provider APEXX exposed names, contact details and booking references for about 500,000 passengers, but no payment data."
+summary: "A breach at payment provider APEXX exposed booking details for about 500,000 Ryanair passengers and 75,000 Jet2 customers. Wizz Air separately lost account emails and password hashes."
 date: 2026-12-12T00:55:00Z
+updated: 2026-12-13T01:02:00Z
 section: breach-watch
 tags: [data-breach, privacy, phishing]
 layout: feature
@@ -13,10 +14,13 @@ points:
   - "Names, contact details and flight booking references for about 500,000 passengers were exposed."
   - "No payment information was compromised, Ryanair and APEXX say, and Ryanair's own systems were not hit."
   - "Online changes to affected bookings are restricted, and APEXX is not processing Ryanair payments for now."
-  - "The real risk is targeted phishing that quotes a genuine booking reference."
+  - "Jet2 confirmed on 12 December that about 75,000 of its customers were in the same APEXX breach; 23 had payment details accessed."
+  - "Wizz Air reported a separate incident: account email addresses and password hashes, found on 10 December."
 affects:
   - { name: "Ryanair", logo: ryanair }
   - { name: "APEXX" }
+  - { name: "Jet2" }
+  - { name: "Wizz Air" }
 image:
   file: "ryanair-boeing-737-landing.jpg"
   alt: "A Ryanair Boeing 737 taxiing on a runway"
@@ -31,6 +35,12 @@ sources:
   - url: https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html
     title: "Ryanair Confirms 500,000 Passengers Exposed in Breach at Payment Firm Apexx"
     publisher: "Security Affairs"
+  - url: https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html
+    title: "Ryanair Wasn't Alone: Wizz Air and Jet2 Confirm Data Breaches"
+    publisher: "Security Affairs"
+  - url: https://www.hellorayo.co.uk/kerrang/uk/news/jet2-wizz-air-ryanair-data-breach
+    title: "Jet2, Wizz Air and Ryanair customers affected by data breach"
+    publisher: "Kerrang! Radio"
 ---
 
 A breach at APEXX, the company that handles some Ryanair payments, has exposed personal details for about 500,000 passengers. Ryanair confirmed the incident on 11 December 2026 and said the intruder reached an APEXX database on or around 3 December. The airline's own systems were not affected, it said, and no payment information was taken.
@@ -84,7 +94,7 @@ columns:
 
 ## The supplier question
 
-APEXX is a London-based payment orchestration firm, the layer that routes a checkout across payment methods and currencies. Reuters noted that its other clients include Virgin Atlantic, Jet2, TUI and ASOS. Neither Ryanair nor APEXX has said whether any other client's customers are involved, how the database was entered, or which travel dates the 500,000 records cover. APEXX says the incident was quickly contained, that independent specialists have confirmed the containment, and that its wider services are running normally.
+APEXX is a London-based payment orchestration firm, the layer that routes a checkout across payment methods and currencies. Reuters noted that its other clients include Virgin Atlantic, Jet2, TUI and ASOS. Jet2 has since confirmed its customers were involved, as set out below. Neither Ryanair nor APEXX has said whether any further client's customers are involved, how the database was entered, or which travel dates the records cover. APEXX says the incident was quickly contained, that independent specialists have confirmed the containment, and that its wider services are running normally.
 
 That leaves a familiar gap. Passengers are told to watch for phishing, but not which bookings sit in the stolen set beyond the individual notices. Anyone who booked with Ryanair and has not seen a notice should still treat a message quoting booking details as unverified until they check it themselves.
 
@@ -101,6 +111,14 @@ items:
     title: "Payments paused, bookings locked down"
     body: "APEXX stops processing Ryanair payments and online changes to affected bookings are restricted while the investigation continues."
 ```
+
+## Update, 12 December: Jet2 in the same breach, Wizz Air separate
+
+Jet2 confirmed on 12 December 2026 that the APEXX breach also involved limited personal data relating to about 75,000 of its customers. For 23 of those customers, payment details were accessed; Jet2 says it has contacted all 23 directly and notified the Information Commissioner's Office. That makes Jet2 the exception to the no-payment-data line that applies to Ryanair passengers, and those 23 customers should watch the affected card closely and follow the advice in Jet2's own notice.
+
+Wizz Air disclosed a different incident in the same news cycle. The airline said it identified on 10 December 2026 that an unauthorised third party had accessed the email addresses linked to some wizzair.com accounts and the password hashes generated from those accounts' passwords — not the passwords themselves. Payment card details were not affected, Wizz Air says; it secured the system, is contacting affected customers directly, and is informing authorities including Hungary's National Authority for Data Protection and Freedom of Information. It has not said how many accounts are involved, and nothing published so far links the Wizz Air incident to APEXX. The combined 575,000 figure in some headlines is Ryanair's roughly 500,000 plus Jet2's roughly 75,000, not a Wizz Air count.
+
+Wizz Air customers who received a notice should change their wizzair.com password through the official site or app, and change the same password anywhere else it was reused. A hash is not a password, but a weak or reused one can still be cracked offline, which is why the airline is asking for resets.
 
 ## What passengers should do now
 
@@ -119,4 +137,4 @@ items:
     body: "Expect fake refund, compensation and rebooking offers in the coming weeks. The stolen contact details make those messages easy to personalise."
 ```
 
-The breach is a reminder that the weakest copy of your data is often not at the company you bought from, but at a supplier you never chose. Until APEXX explains how its database was reached and whether other airlines' passengers are in the same set, the booking reference in a stranger's message should be treated as decoration, not proof.
+The breach is a reminder that the weakest copy of your data is often not at the company you bought from, but at a supplier you never chose. Until APEXX explains how its database was reached and whether still more airlines' passengers are in the same set, the booking reference in a stranger's message should be treated as decoration, not proof.
