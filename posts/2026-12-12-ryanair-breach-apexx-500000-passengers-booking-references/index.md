@@ -1,8 +1,8 @@
 ---
 title: "Ryanair breach at APEXX exposes 500,000 passengers' booking references"
-summary: "A breach at payment provider APEXX exposed booking details for about 500,000 Ryanair passengers and 75,000 Jet2 customers. Wizz Air separately lost account emails and password hashes."
+summary: "A breach at payment provider APEXX exposed booking details for about 500,000 Ryanair passengers, 75,000 Jet2 customers and about 100 Virgin Atlantic customers. Wizz Air separately lost account emails and password hashes."
 date: 2026-12-12T00:55:00Z
-updated: 2026-12-13T01:02:00Z
+updated: 2026-12-13T12:59:00Z
 section: breach-watch
 tags: [data-breach, privacy, phishing]
 layout: feature
@@ -13,13 +13,14 @@ points:
   - "Ryanair confirmed the APEXX breach on 11 December 2026; the database was accessed on or around 3 December."
   - "Names, contact details and flight booking references for about 500,000 passengers were exposed."
   - "No payment information was compromised, Ryanair and APEXX say, and Ryanair's own systems were not hit."
-  - "Online changes to affected bookings are restricted, and APEXX is not processing Ryanair payments for now."
   - "Jet2 confirmed on 12 December that about 75,000 of its customers were in the same APEXX breach; 23 had payment details accessed."
+  - "Virgin Atlantic confirmed on 12 December that about 100 customers were affected, with no payment information compromised."
   - "Wizz Air reported a separate incident: account email addresses and password hashes, found on 10 December."
 affects:
   - { name: "Ryanair", logo: ryanair }
   - { name: "APEXX" }
   - { name: "Jet2" }
+  - { name: "Virgin Atlantic", logo: virginatlantic }
   - { name: "Wizz Air" }
 image:
   file: "ryanair-boeing-737-landing.jpg"
@@ -41,6 +42,12 @@ sources:
   - url: https://www.hellorayo.co.uk/kerrang/uk/news/jet2-wizz-air-ryanair-data-breach
     title: "Jet2, Wizz Air and Ryanair customers affected by data breach"
     publisher: "Kerrang! Radio"
+  - url: https://www.marketreview.com/news/virgin-atlantic-data-breach/
+    title: "Virgin Atlantic Data Breach Affects Around 100 Customers"
+    publisher: "Market Review"
+  - url: https://www.gulfnewsweek.com/virgin-atlantic-confirms-customer-data-loss-at-apexx/
+    title: "Virgin Atlantic confirms customer data loss at APEXX"
+    publisher: "Gulf News Week"
 ---
 
 A breach at APEXX, the company that handles some Ryanair payments, has exposed personal details for about 500,000 passengers. Ryanair confirmed the incident on 11 December 2026 and said the intruder reached an APEXX database on or around 3 December. The airline's own systems were not affected, it said, and no payment information was taken.
@@ -94,7 +101,7 @@ columns:
 
 ## The supplier question
 
-APEXX is a London-based payment orchestration firm, the layer that routes a checkout across payment methods and currencies. Reuters noted that its other clients include Virgin Atlantic, Jet2, TUI and ASOS. Jet2 has since confirmed its customers were involved, as set out below. Neither Ryanair nor APEXX has said whether any further client's customers are involved, how the database was entered, or which travel dates the records cover. APEXX says the incident was quickly contained, that independent specialists have confirmed the containment, and that its wider services are running normally.
+APEXX is a London-based payment orchestration firm, the layer that routes a checkout across payment methods and currencies. Reuters noted that its other clients include Virgin Atlantic, Jet2, TUI and ASOS. Jet2 and Virgin Atlantic have since confirmed their customers were involved, as set out below. Neither Ryanair nor APEXX has said whether customers of any other client are involved, how the database was entered, or which travel dates the records cover. Being an APEXX client is not, on its own, confirmation that a company's customers were affected. APEXX says the incident was quickly contained, that independent specialists have confirmed the containment, and that its wider services are running normally.
 
 That leaves a familiar gap. Passengers are told to watch for phishing, but not which bookings sit in the stolen set beyond the individual notices. Anyone who booked with Ryanair and has not seen a notice should still treat a message quoting booking details as unverified until they check it themselves.
 
@@ -110,6 +117,9 @@ items:
   - date: "11 Dec 2026"
     title: "Payments paused, bookings locked down"
     body: "APEXX stops processing Ryanair payments and online changes to affected bookings are restricted while the investigation continues."
+  - date: "12 Dec 2026"
+    title: "Jet2 and Virgin Atlantic confirm impact"
+    body: "Jet2 puts its affected customers at about 75,000, including 23 whose payment details were accessed. Virgin Atlantic puts its figure at about 100, with no payment information compromised."
 ```
 
 ## Update, 12 December: Jet2 in the same breach, Wizz Air separate
@@ -119,6 +129,14 @@ Jet2 confirmed on 12 December 2026 that the APEXX breach also involved limited p
 Wizz Air disclosed a different incident in the same news cycle. The airline said it identified on 10 December 2026 that an unauthorised third party had accessed the email addresses linked to some wizzair.com accounts and the password hashes generated from those accounts' passwords — not the passwords themselves. Payment card details were not affected, Wizz Air says; it secured the system, is contacting affected customers directly, and is informing authorities including Hungary's National Authority for Data Protection and Freedom of Information. It has not said how many accounts are involved, and nothing published so far links the Wizz Air incident to APEXX. The combined 575,000 figure in some headlines is Ryanair's roughly 500,000 plus Jet2's roughly 75,000, not a Wizz Air count.
 
 Wizz Air customers who received a notice should change their wizzair.com password through the official site or app, and change the same password anywhere else it was reused. A hash is not a password, but a weak or reused one can still be cracked offline, which is why the airline is asking for resets.
+
+## Update, 12 December: Virgin Atlantic confirms about 100 customers
+
+Virgin Atlantic confirmed on the afternoon of 12 December 2026 that the APEXX breach also affected about 100 of its customers. The airline said no payment information belonging to its customers was compromised, and that APEXX processes less than 1 percent of its transactions, which is why its figure is far smaller than Ryanair's or Jet2's. It said it was working with the provider to establish the full extent of the incident.
+
+Virgin Atlantic has not published the exact categories of customer information involved, so its customers should not assume the Ryanair field list applies unchanged to them. The combined figure of about 575,000 in many headlines remains Ryanair's roughly 500,000 plus Jet2's roughly 75,000; Virgin Atlantic's roughly 100 does not change that rounded total, and Wizz Air's separate incident is not part of it.
+
+Anyone who booked through Virgin Atlantic and receives an unexpected message about a refund, a schedule change or a payment problem should check the booking through the official site or app rather than through a link in the message, and should never supply card details in response to such a request.
 
 ## What passengers should do now
 
