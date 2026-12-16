@@ -2,6 +2,7 @@
 title: "Update Next.js now: 16.5.2 fixes eight security flaws"
 summary: "Next.js released 16.5.2 and 15.5.31 on 15 December 2026 to fix eight flaws, five rated high, including one that can leak platform credentials."
 date: 2026-12-16T13:06:00Z
+updated: 2026-12-16T13:15:50Z
 section: patch-notes
 tags: [vulnerabilities, patch, api-keys]
 layout: standard
@@ -93,7 +94,7 @@ items:
   - title: "Check the version you actually run"
     body: "Confirm the installed Next.js version in the lockfile and in production, including sub-packages in a monorepo, not only the version range in the manifest."
   - title: "Upgrade on your line"
-    body: "Run npm install next@16.5.2 on the 16 line, or npm install next@15.5.31 if staying on 15. There is no patched 16.4 release, so older 16 installs move to 16.5.2."
+    body: "Install version 16.5.2 of the next package on the 16 line, or version 15.5.31 if staying on 15. There is no patched 16.4 release, so older 16 installs move to 16.5.2."
   - title: "Rebuild and redeploy"
     body: "A version bump in the repository does nothing until the app is rebuilt and the new build serves traffic. Confirm the deployed build reports the fixed version."
   - title: "Rotate secrets if the leak conditions applied"
