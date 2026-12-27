@@ -1,7 +1,8 @@
 ---
-title: "Electrolux Australia card skimmer ran on five online stores"
-summary: "Electrolux confirmed on 25 December 2026 that it is investigating a card-skimming attack on five Australian online stores, with code present since at least 30 November."
+title: "Electrolux Australia card skimmer may have hit 18,000 shoppers"
+summary: "Electrolux said on 27 December 2026 that about 18,000 Australian shoppers may be affected by card-skimming code that ran on five online stores from 1 September."
 date: 2026-12-26T00:56:00Z
+updated: 2026-12-27T12:55:00Z
 section: breach-watch
 tags: [data-breach, privacy, phishing]
 layout: standard
@@ -9,10 +10,12 @@ accent: red
 kicker: "Breach Watch"
 toc: true
 points:
-  - "Malicious checkout code was found on the Electrolux, Westinghouse, AEG, BeefEater and Unilux Australian online stores."
-  - "Researchers say the skimmer was live on 25 December 2026 and present on the Westinghouse store since at least 30 November."
-  - "Electrolux stopped access to payment gateways on all five sites while it investigates whether card data was taken."
-  - "Anyone who typed card details into these stores since late November should check statements and consider a replacement card."
+  - "Electrolux put the possible toll at about 18,000 customers in a statement on 27 December 2026."
+  - "The malicious script ran on five Australian stores from 1 September to 25 December 2026, the company says."
+  - "Names, email and postal addresses, phone numbers and credit card details may have been collected."
+  - "Electrolux says the attackers came in through access held by an unnamed third-party supplier."
+  - "All five sites were repaired and operating normally, including checkout, from 26 December."
+  - "Shoppers who paid by card in that window should check statements and ask their bank about a new card."
 affects:
   - name: "Electrolux Australia"
 image:
@@ -20,47 +23,57 @@ image:
   alt: "An Electrolux kitchen range hood above a tiled splashback and worktop"
   caption: "Image: Electrolux"
 sources:
-  - url: https://beinsure.com/news/electrolux-suspends-online-payments-after-card-skimming-attack/
-    title: "Electrolux suspends online payments after card-skimming cyberattack hits five websites"
-    publisher: "Beinsure"
+  - url: https://aapnews.aap.com.au/news/credit-cards-among-data-compromised-in-electrolux-hack
+    title: "Cards leaked in Electrolux hack, Bunnings buyers warned"
+    publisher: "Australian Associated Press"
+  - url: https://live.euronext.com/en/financial-news/electrolux-says-cyberattack-australian-online-stores-may-impact-18000-customers
+    title: "Electrolux says cyberattack on Australian online stores may impact 18,000 customers"
+    publisher: "Reuters"
   - url: https://ozbreach.com/reports/electrolux-card-skimmer
     title: "Suspected card-skimming code was on five Electrolux online shops by 9 September, OzBreach finds"
     publisher: "OzBreach"
 related: [security]
 ---
 
-Electrolux confirmed on 25 December 2026 that it is investigating a suspected data breach across five of its Australian online stores, after security researchers found card-skimming code running on their checkouts. The company stopped access to the payment gateways on all five sites as a precaution.
+Electrolux said on 27 December 2026 that about 18,000 customers may be affected by the card-skimming attack on five of its Australian online stores. The company put the exposure window at 1 September to 25 December 2026, far longer than the late-November start first confirmed by researchers, and said the attackers got in through access held by one of its third-party suppliers.
 
-The affected stores sell parts and accessories under the Electrolux, Westinghouse, AEG, BeefEater and Unilux brands, and they share the same underlying shopping platform. That shared platform is why one compromise could put the same hidden code on every storefront at once.
-
-## What researchers found
-
-UK researcher Scott Helme documented the malicious activity on 24 December, and Australian security firm Dvuln independently verified a live payment card skimmer on the checkouts of all five stores. Dvuln said the code was still active at 3pm Australian Eastern Daylight Time on 25 December, and that it had been present on the Westinghouse store since at least 30 November 2026.
-
-That timing covers the Cyber Monday sales period and most of the Christmas shopping season. A separate check by OzBreach, which examined the stores on the morning of 25 December, found the same script on all five shops and reported evidence it may have been present far earlier, by 9 September. Electrolux has not confirmed when each store was compromised.
+The stores sell parts and accessories under the Electrolux, Westinghouse, AEG, BeefEater and Unilux brands. A malicious script redirected shoppers to an unauthorised form that collected what they typed, which Electrolux says may include names, email and postal addresses, phone numbers and credit card details.
 
 ```stats
 wide: true
-caption: "The five affected Australian stores and the known window"
+caption: "Figures from Electrolux's statement of 27 December 2026"
 items:
-  - value: "5"
-    label: "Online stores affected"
-    note: "Electrolux, Westinghouse, AEG, BeefEater, Unilux"
+  - value: "18,000"
+    label: "Customers who may be affected"
+    note: "Company estimate at this stage"
     tone: red
-  - value: "30 Nov"
-    label: "Skimmer present on Westinghouse by"
-    note: "Earliest date confirmed by Dvuln"
+  - value: "1 Sep - 25 Dec"
+    label: "Script active on the stores"
+    note: "Nearly four months"
     tone: yellow
-  - value: "25 Dec"
-    label: "Still live, then gateways stopped"
+  - value: "5"
+    label: "Australian online stores"
+    note: "Electrolux, Westinghouse, AEG, BeefEater, Unilux"
     tone: blue
+  - value: "26 Dec"
+    label: "Sites repaired and trading"
+    note: "Checkout and payments included"
+    tone: green
 ```
+
+## What changed in the 27 December statement
+
+When Electrolux first confirmed the incident on 25 December, it stopped access to the payment gateways on all five sites and could not say whether card data had been taken or how many shoppers were involved. Researchers had found the skimmer live that day, present on the Westinghouse store since at least 30 November, with separate evidence pointing to early September.
+
+The new statement settles the window and gives a first headcount. Electrolux said its initial investigations indicate the script was placed without authorisation using access held by a third-party supplier, which it has not named, and that data entered between 1 September and 25 December could have been fraudulently collected. It said there is no evidence its core systems or databases were compromised.
+
+The sites were repaired and have operated normally, including checkout and payment services, since 26 December, with additional security measures and increased monitoring. Electrolux said it will start contacting consumers who may be affected as soon as it has further clarity on contact details, which means affected shoppers may hear from their bank before they hear from the company.
 
 ## How a checkout skimmer works
 
 A skimmer does not break into a shopper's computer or fake the store's address. It runs inside the genuine checkout page, so the address bar, the branding and the order confirmation all look normal. In this case, researchers described a fraudulent look-alike payment window that appeared first, captured the card number, expiry date and security code, and sent them to the attackers before the real payment went through.
 
-That is why shoppers rarely notice anything. The purchase succeeds, the goods arrive, and the first sign of trouble is usually a small unfamiliar charge weeks later, or a bank alert. It is also why the number of victims is hard to state early: Electrolux has not yet said how many shoppers used the five stores while the code was present, or whether card data was actually taken.
+That is why shoppers rarely notice anything. The purchase succeeds, the goods arrive, and the first sign of trouble is usually a small unfamiliar charge weeks later, or a bank alert. With a window stretching back to 1 September, some skimmed cards may already have been tested or used.
 
 ```callout
 tone: yellow
@@ -68,19 +81,13 @@ title: "A successful order proves nothing"
 icon: warning
 body: |
   With a checkout skimmer, the real payment still completes. If you bought
-  from one of the five stores since late November, a normal confirmation
-  email does not mean your card details stayed private.
+  from one of the five stores between September and Christmas Day, a normal
+  confirmation email does not mean your card details stayed private.
 ```
-
-## What Electrolux has done
-
-Electrolux Group said it was made aware of a potential breach on five of its online portals on 25 December and began investigating. As a precaution, it stopped access to the payment gateways on all sites until the investigation is complete. The stores were taken offline during 25 December and later returned, with researchers reporting the code gone by late that evening.
-
-The company has not confirmed how the code got in, how long it ran on each store, or whether customer payment information was exfiltrated. Those answers decide whether this stays a contained scare or becomes a formal breach notification to affected shoppers.
 
 ## What shoppers should do now
 
-Anyone who typed payment card details into the Australian online stores for Electrolux, Westinghouse, AEG, BeefEater or Unilux since late November 2026 should treat the card as potentially exposed. Given the OzBreach finding, checking statements back to September is prudent.
+Anyone who typed payment card details into the Australian online stores for Electrolux, Westinghouse, AEG, BeefEater or Unilux between 1 September and 25 December 2026 should treat the card as potentially exposed. Electrolux recommends checking card statements and contacting the bank or card issuer directly about any suspicious transactions. Do not wait for the company's notification round.
 
 ```steps
 title: "If you paid on one of the five stores"
@@ -97,6 +104,6 @@ items:
 
 ## The wider pattern
 
-This is the second Australian checkout skimming case confirmed within days, following the Supre breach disclosed on 24 December, in which a fake payment form may have captured card details from 32,462 shoppers. Both cases exploited code running inside real stores during the busiest shopping weeks of the year, when transaction volumes are high and security teams are thinly staffed.
+This is the second Australian checkout skimming case confirmed within days, following the Supre breach disclosed on 24 December, in which a fake payment form may have captured card details from 32,462 shoppers. Both cases exploited code running inside real stores during the busiest shopping weeks of the year, and the Electrolux case adds a supplier-access route that the company still has not explained in detail.
 
-For Electrolux shoppers, the immediate question is narrow: did you enter card details on one of the five stores, and has anything unfamiliar appeared since? Until the company finishes its investigation and says whether data was taken, checking statements and replacing the card are the steps that do not depend on its answer.
+For Electrolux shoppers, the immediate question is narrow: did you enter card details on one of the five stores between September and Christmas Day, and has anything unfamiliar appeared since? The 18,000 figure is the company's estimate at this stage, and forensic work is continuing, so the count and the window could still move.
