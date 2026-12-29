@@ -2,6 +2,7 @@
 title: "Spark NZ breach: 85,000 customers had contact and account details accessed"
 summary: "Spark said on 28 December 2026 that names, emails, phone and account numbers of about 85,000 customers were accessed, plus home addresses for about 2,000."
 date: 2026-12-29T00:55:00Z
+updated: 2026-12-29T01:08:00Z
 section: breach-watch
 tags: [data-breach, privacy, phishing]
 layout: standard
@@ -39,7 +40,7 @@ type: hbar
 title: "Customers Spark says were affected"
 unit: customers
 source: "Spark statement reported 28 December 2026"
-labels: [Names, contacts and account numbers, Physical addresses as well]
+labels: ["Names, contacts, account numbers", "Physical addresses as well"]
 series:
   - name: Customers
     values: [85000, 2000]
