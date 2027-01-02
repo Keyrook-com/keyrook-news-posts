@@ -2,6 +2,7 @@
 title: "Lithuania e-government breach exposes 2.9 million users"
 summary: "Lithuania confirmed on 1 January 2027 that attackers stole names, birth dates and personal codes for 2.9 million e-government gateway users."
 date: 2027-01-02T00:57:00Z
+updated: 2027-01-02T01:18:00Z
 section: breach-watch
 tags: [data-breach, privacy, phishing]
 layout: standard
@@ -16,15 +17,12 @@ points:
   - "Attackers entered through the Geological Survey network and used its trusted gateway link."
   - "The stolen fields alone cannot open bank accounts, but they make impersonation far easier."
 affects:
-  - name: "Lithuania Electronic Government Gateway (VIISP)"
+  - name: "Electronic Government Gateway"
 image:
   file: "vilnius-old-town-lithuania.jpg"
   alt: "Old town rooftops and church towers in Vilnius, Lithuania"
-  caption: "Image: Wikimedia Commons"
+  caption: "Image: Augustas Didzgalvis, Wikimedia Commons"
 sources:
-  - url: https://vssa.lrv.lt/lt/naujienos/naujausia-informacija-apie-kibernetini-incidenta-valstybes-informaciniu-istekliu-saveikos-platformoje-4yR/
-    title: "Latest information on the cyber incident in the State Information Resources Interoperability Platform"
-    publisher: "State Digital Solutions Agency (VSSA)"
   - url: https://breachnews.com/breaches/lithuania-e-government-data-breach/
     title: "Lithuania Confirms E-Government Breach Affecting 2.9M Users"
     publisher: "BreachNews"
